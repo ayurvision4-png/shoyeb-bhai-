@@ -59,13 +59,13 @@ add("u03a_tulsi_confess", "f", [
  us("f", "अब समझ आया, वो आदत यूँ ही नहीं थी। एक मिनट रुकिए।", "Ab samajh aaya, wo *aadat yun hi nahi thi. *Ek minute ruko.", ["ELDER_IN", "SPICE_IN"]),
  us("f", "आज पत्ते लाना, तोड़ना, धोना, इतना समय किसके पास है?", "Aaj *patte laana, todna, dhona, itna *time kiske paas hai?", ["OFFICE_IN", "KIT_IN"]),
  up("f", "तुलसी ड्रॉप्स में तुलसी की पाँच किस्में हैं: श्याम, राम, वन, अर्जक और कपूर।", "Tulsi Drops mein *5 kisme: shyam, ram, van, arjak, kapoor.", [ph(TD, 5), ph(TD, 1)]),
- up("f", "पैक के हिसाब से: बड़े चार बूँद, बच्चे दो बूँद, पानी में, दिन में दो बार।", "Pack ke hisaab se: *bade 4 boond, *bachche 2 boond, paani mein, *din mein 2 baar.", [ph(TD, 2), ph(TD, 7)]),
+ up("f", "पैक के हिसाब से: बड़े चार बूँद, बच्चे दो बूँद, पानी में, दिन में दो बार।", "Pack ke hisaab se: *bade 4 boond, *bachche 2 boond, paani mein, *din mein 2 baar.", ["photo:products_ds/tulsi_drops/02c.jpg", ph(TD, 7)]),
  uc("f", "आपके घर में तुलसी की आदत कौन निभाता है? कमेंट कीजिए, तुलसी लिखिए!", "Aapke ghar mein *tulsi ki aadat kaun nibhata hai? Comment karo, *TULSI likho!", ["FX_PRES", "WALK_IN"], "TULSI")])
 add("u03b_tulsi_skeptic", "m", [
  uh("m", "तुलसी की बूँदें? पत्ते खा लो, क्या ज़रूरत है!", "Tulsi ki boondein? *Patte kha lo, kya *zaroorat hai!", ["FX_POINT", "FX_NO"], ["TULSI DROPS?", "*PATTE KAAFI?"]),
  us("f", "पत्ते बहुत अच्छे हैं! पर रोज़ ताज़े मिलना, हर किस्म मिलना, आसान नहीं।", "Patte *bahut achhe hain! Par *roz taaze milna, *har kism milna, aasan nahi.", ["FX_PRES", "HERBS"]),
  up("f", "तुलसी ड्रॉप्स पाँच तरह की तुलसी का सुविधाजनक रूप है।", "Tulsi Drops *5 tarah ki tulsi ka *suvidhajanak roop hai.", [ph(TD, 5), ph(TD, 7)]),
- up("f", "पानी में डालिए और पी लीजिए। बड़े चार बूँद, दिन में दो बार, पैक के हिसाब से।", "Paani mein daaliye aur *pee lijiye. *Bade 4 boond, din mein 2 baar, *pack ke hisaab se.", [ph(TD, 2), "WATER"]),
+ up("f", "पानी में डालिए और पी लीजिए। बड़े चार बूँद, दिन में दो बार, पैक के हिसाब से।", "Paani mein daaliye aur *pee lijiye. *Bade 4 boond, din mein 2 baar, *pack ke hisaab se.", ["photo:products_ds/tulsi_drops/02c.jpg", "WATER"]),
  us("m", "ठीक है, पत्ते भी अच्छे, और सुविधा के लिए बूँदें भी। समझ आया।", "Theek hai, *patte bhi achhe, aur *suvidha ke liye boondein bhi. Samajh aaya.", ["FX_THINK", "FX_EXC"]),
  uc("f", "आप सुबह तुलसी लेते हैं? कमेंट कीजिए, तुलसी लिखिए!", "Aap subah *tulsi lete ho? Comment karo, *TULSI likho!", ["FX_TALK", "WALK_IN"], "TULSI")])
 
@@ -132,4 +132,8 @@ add("u07b_seabuck_skeptic", "m", [
  up("f", "हिमालयन सी बकथॉर्न, हल्दी, अश्वगंधा, गिलोय, शतावरी, और चीनी अलग से नहीं।", "*Himalayan sea buckthorn, haldi, ashwagandha, giloy, shatavari, *no added sugar.", [ph(SB, 6), ph(SB, 5)]),
  up("f", "तीस मिलीलीटर ड्रिंक और तीस मिलीलीटर गुनगुना पानी, सुबह या शाम।", "*30 ml drink aur *30 ml gunguna paani, *subah ya shaam.", [ph(SB, 2), ph(SB, 7)]),
  uc("m", "ठीक है, समझ आया। आप क्या लेते हैं? कमेंट कीजिए, सी लिखिए!", "Theek hai, samajh aaya. Aap *kya lete ho? Comment karo, *SEA likho!", ["FX_EXC", "FX_NAM"], "SEA")])
+# product-matched end cards (brand tagline stays)
+EC4 = {"u01": "end_beautilook", "u02": "end_slimtea", "u03": "imm_tulsi", "u04": "weak_berry", "u05": "nut_protein", "u06": "nut_spirulina", "u07": "imm_sea"}
+for _r in R:
+    if _r["name"] in NEW4: _r["end_card"] = EC4[_r["name"][:3]]
 print("v4 UGC reels:", NEW4)

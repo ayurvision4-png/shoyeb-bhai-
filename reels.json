@@ -12448,7 +12448,7 @@
    614,
    871
   ],
-  "end_card": "end_beautilook",
+  "end_card": "end_slimtea",
   "end_say": "फील गुड, लुक गुड, लिव बेटर!",
   "end_cap": "Feel Good, Look Good, Live Better!",
   "end_pad": 1.0
@@ -12582,7 +12582,7 @@
    614,
    871
   ],
-  "end_card": "end_beautilook",
+  "end_card": "end_slimtea",
   "end_say": "फील गुड, लुक गुड, लिव बेटर!",
   "end_cap": "Feel Good, Look Good, Live Better!",
   "end_pad": 1.0
@@ -12678,7 +12678,7 @@
     "txt": "Pack ke hisaab se: *bade 4 boond, *bachche 2 boond, paani mein, *din mein 2 baar.",
     "shots": [
      {
-      "photo": "products_ds/tulsi_drops/02.jpg"
+      "photo": "products_ds/tulsi_drops/02c.jpg"
      },
      {
       "photo": "products_ds/tulsi_drops/07.jpg"
@@ -12723,7 +12723,7 @@
    614,
    871
   ],
-  "end_card": "end_beautilook",
+  "end_card": "imm_tulsi",
   "end_say": "फील गुड, लुक गुड, लिव बेटर!",
   "end_cap": "Feel Good, Look Good, Live Better!",
   "end_pad": 1.0
@@ -12795,7 +12795,7 @@
     "txt": "Paani mein daaliye aur *pee lijiye. *Bade 4 boond, din mein 2 baar, *pack ke hisaab se.",
     "shots": [
      {
-      "photo": "products_ds/tulsi_drops/02.jpg"
+      "photo": "products_ds/tulsi_drops/02c.jpg"
      },
      {
       "clip": [
@@ -12861,7 +12861,7 @@
    614,
    871
   ],
-  "end_card": "end_beautilook",
+  "end_card": "imm_tulsi",
   "end_say": "फील गुड, लुक गुड, लिव बेटर!",
   "end_cap": "Feel Good, Look Good, Live Better!",
   "end_pad": 1.0
@@ -13004,7 +13004,7 @@
    614,
    871
   ],
-  "end_card": "end_beautilook",
+  "end_card": "weak_berry",
   "end_say": "फील गुड, लुक गुड, लिव बेटर!",
   "end_cap": "Feel Good, Look Good, Live Better!",
   "end_pad": 1.0
@@ -13136,7 +13136,7 @@
    614,
    871
   ],
-  "end_card": "end_beautilook",
+  "end_card": "weak_berry",
   "end_say": "फील गुड, लुक गुड, लिव बेटर!",
   "end_cap": "Feel Good, Look Good, Live Better!",
   "end_pad": 1.0
@@ -13288,7 +13288,7 @@
    614,
    871
   ],
-  "end_card": "end_beautilook",
+  "end_card": "nut_protein",
   "end_say": "फील गुड, लुक गुड, लिव बेटर!",
   "end_cap": "Feel Good, Look Good, Live Better!",
   "end_pad": 1.0
@@ -13419,7 +13419,7 @@
    614,
    871
   ],
-  "end_card": "end_beautilook",
+  "end_card": "nut_protein",
   "end_say": "फील गुड, लुक गुड, लिव बेटर!",
   "end_cap": "Feel Good, Look Good, Live Better!",
   "end_pad": 1.0
@@ -13561,7 +13561,7 @@
    614,
    871
   ],
-  "end_card": "end_beautilook",
+  "end_card": "nut_spirulina",
   "end_say": "फील गुड, लुक गुड, लिव बेटर!",
   "end_cap": "Feel Good, Look Good, Live Better!",
   "end_pad": 1.0
@@ -13697,7 +13697,7 @@
    614,
    871
   ],
-  "end_card": "end_beautilook",
+  "end_card": "nut_spirulina",
   "end_say": "फील गुड, लुक गुड, लिव बेटर!",
   "end_cap": "Feel Good, Look Good, Live Better!",
   "end_pad": 1.0
@@ -13840,7 +13840,7 @@
    614,
    871
   ],
-  "end_card": "end_beautilook",
+  "end_card": "imm_sea",
   "end_say": "फील गुड, लुक गुड, लिव बेटर!",
   "end_cap": "Feel Good, Look Good, Live Better!",
   "end_pad": 1.0
@@ -13963,7 +13963,7 @@
    614,
    871
   ],
-  "end_card": "end_beautilook",
+  "end_card": "imm_sea",
   "end_say": "फील गुड, लुक गुड, लिव बेटर!",
   "end_cap": "Feel Good, Look Good, Live Better!",
   "end_pad": 1.0

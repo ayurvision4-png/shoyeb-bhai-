@@ -13,18 +13,13 @@ CLIP OK ['IN_man_no'] -> px10515013
 CLIP OK ['IN_man_point_up'] -> px10149177
 CLIP OK ['IN_woman_present'] -> px10149028
 CLIP OK ['IN_woman_talk'] -> px10271743
-edge-tts retry 0 No audio was received. Please verify that your parameters are correct.
-edge-tts retry 1 No audio was received. Please verify that your parameters are correct.
 CLIP OK ['IN_man_think'] -> px16072503
 CLIP OK ['IN_office_woman', 'IN_office_man_think', 'IN_teen_laptop'] -> px31003345
 CLIP OK ['IN_yoga_woman', 'IN_yoga_woman2', 'IN_yoga_man_garden', 'IN_namaste_women', 'IN_woman_namaste_smile'] -> px8811278
 CLIP OK ['IN_kitchen_woman', 'IN_kitchen_woman2', 'IN_kitchen_stove'] -> px8844432
-edge-tts retry 0 No audio was received. Please verify that your parameters are correct.
 CLIP OK ['IN_man_excited'] -> px10515024
 CLIP OK ['IN_man_namaste'] -> px10149186
 done u01b_beauti_skeptic 37.6 s
-edge-tts retry 0 No audio was received. Please verify that your parameters are correct.
-edge-tts retry 1 No audio was received. Please verify that your parameters are correct.
 CLIP OK ['IN_man_shock'] -> px10149184
 CLIP OK ['IN_chai_kolkata', 'IN_chai_cup_clay', 'IN_chai_pour_clay', 'IN_chai_stove', 'IN_chai_brass'] -> px37452498
 CLIP OK ['IN_chai_kolkata', 'IN_chai_cup_clay', 'IN_chai_pour_clay', 'IN_chai_stove', 'IN_chai_brass'] -> px3408135
@@ -58,8 +53,6 @@ CLIP OK ['IN_man_no'] -> px10515013
 CLIP OK ['IN_woman_present'] -> px10149028
 CLIP OK ['woman-cutting-herbs-in-the-kitchen', 'farmers-market-display-of-fresh-herbs', 'chopping-up-herbs', 'adding-herbs-to-a-bowl'] -> 22898
 CLIP OK ['woman-drinks-water-from-her-glass', 'woman-drinks-from-water-bottle', 'silhouette-of-man-drinking-water'] -> 26097
-edge-tts retry 0 No audio was received. Please verify that your parameters are correct.
-edge-tts retry 1 No audio was received. Please verify that your parameters are correct.
 CLIP OK ['IN_man_think'] -> px16072503
 CLIP OK ['IN_man_excited'] -> px10515024
 CLIP OK ['IN_woman_talk'] -> px10271743
@@ -69,13 +62,8 @@ CLIP OK ['IN_man_stare'] -> px8965302
 CLIP OK ['IN_chai_kolkata', 'IN_chai_cup_clay', 'IN_chai_pour_clay', 'IN_chai_stove', 'IN_chai_brass'] -> px37452498
 CLIP OK ['waking-up-and-drinking-coffee', 'male-office-worker-yawning'] -> 32137
 CLIP OK ['morning-coffee', 'coffee-and-music-in-the-morning'] -> 43391
-edge-tts retry 0 No audio was received. Please verify that your parameters are correct.
 CLIP OK ['IN_office_woman', 'IN_office_man_think', 'IN_teen_laptop'] -> px7581227
 CLIP OK ['IN_elder_phone', 'IN_teen_laptop'] -> px36717013
-edge-tts retry 0 No audio was received. Please verify that your parameters are correct.
-edge-tts retry 1 No audio was received. Please verify that your parameters are correct.
-edge-tts retry 2 No audio was received. Please verify that your parameters are correct.
-edge-tts retry 3 No audio was received. Please verify that your parameters are correct.
 CLIP OK ['woman-drinks-water-from-her-glass', 'woman-drinks-from-water-bottle', 'silhouette-of-man-drinking-water'] -> 597
 CLIP OK ['IN_man_excited'] -> px10515024
 CLIP OK ['a-woman-choosing-fruit', 'blending-a-fruit-smoothie', 'fresh-sliced-fruit'] -> 43905
@@ -99,8 +87,6 @@ CLIP OK ['milk-being-poured', 'continuous-stream-of-pristine-white-milk'] -> 499
 CLIP OK ['IN_woman_present'] -> px10149028
 CLIP OK ['IN_woman_talk'] -> px10271743
 done u05a_protein_confess 44.0 s
-edge-tts retry 0 No audio was received. Please verify that your parameters are correct.
-edge-tts retry 1 No audio was received. Please verify that your parameters are correct.
 CLIP OK ['IN_man_no'] -> px10515013
 CLIP OK ['people-running-on-treadmills', 'woman-doing-warm-up-exercises', 'bodybuilder'] -> 23348
 CLIP OK ['IN_woman_present'] -> px10149028
@@ -112,10 +98,8 @@ CLIP OK ['IN_man_namaste'] -> px10149186
 done u05b_protein_skeptic 36.6 s
 CLIP OK ['IN_man_think'] -> px16072503
 CLIP OK ['fresh-vegetables-on-a-wooden-board', 'chef-preparing-salad'] -> 13258
-edge-tts retry 0 No audio was received. Please verify that your parameters are correct.
 CLIP OK ['IN_family_table', 'IN_thali_close', 'IN_man_table', 'IN_boy_eat', 'IN_curry_dish'] -> px40342172
 CLIP OK ['fresh-vegetables-on-a-wooden-board', 'chef-preparing-salad'] -> 10420
-edge-tts retry 0 No audio was received. Please verify that your parameters are correct.
 CLIP OK ['IN_office_woman', 'IN_office_man_think', 'IN_teen_laptop'] -> px31003345
 CLIP OK ['IN_elder_phone', 'IN_teen_laptop'] -> px36717013
 CLIP OK ['a-woman-choosing-fruit', 'blending-a-fruit-smoothie', 'fresh-sliced-fruit'] -> 10419

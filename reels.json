@@ -12026,5 +12026,1946 @@
   "end_say": "फील गुड, लुक गुड, लिव बेटर!",
   "end_cap": "Feel Good, Look Good, Live Better!",
   "end_pad": 1.0
+ },
+ {
+  "name": "u01a_beauti_confess",
+  "scenes": [
+   {
+    "v": "f",
+    "say": "मैं सालों तक एक गलती करती रही: शाम पाँच बजे की भूख में सीधा बिस्कुट!",
+    "txt": "Main saalon ek *galti karti rahi: *shaam 5 baje ki bhookh mein seedha *biscuit!",
+    "shots": [
+     {
+      "clip": [
+       "IN_woman_shrug"
+      ]
+     },
+     {
+      "clip": [
+       "IN_street_samosa",
+       "IN_street_vadapav",
+       "IN_street_fry"
+      ]
+     }
+    ],
+    "big": [
+     "SHAAM 5 BAJE",
+     "*YE GALTI?"
+    ],
+    "big_y": 1000,
+    "big_size": 100,
+    "cap_y": 1400
+   },
+   {
+    "v": "f",
+    "say": "वो भूख असल में क्यों लगती है? जवाब आख़िर में है, रुकिए।",
+    "txt": "Wo bhookh asal mein *kyun lagti hai? *Jawab aakhir mein, ruko!",
+    "shots": [
+     {
+      "clip": [
+       "IN_office_woman",
+       "IN_office_man_think",
+       "IN_teen_laptop"
+      ]
+     },
+     {
+      "clip": [
+       "a-businesswoman-going-upstairs-in-a-hurry"
+      ]
+     }
+    ]
+   },
+   {
+    "v": "f",
+    "say": "दिन भर बैठे रहना, तनाव, और बेतरतीब खाना। ये हम सबकी कहानी है।",
+    "txt": "Din bhar *baithna, *tension, aur *bekaar khana. Ye hum sabki kahani hai.",
+    "shots": [
+     {
+      "clip": [
+       "IN_office_woman",
+       "IN_office_man_think",
+       "IN_teen_laptop"
+      ]
+     },
+     {
+      "clip": [
+       "IN_elder_phone",
+       "IN_teen_laptop"
+      ]
+     }
+    ]
+   },
+   {
+    "v": "f",
+    "say": "ब्यूटीलुक का रूटीन देखिए: सुबह वन, शाम पाँच बजे टू, और रात को थ्री।",
+    "txt": "Beautilook ka routine: subah *B1, shaam *5 baje *B2, raat *B3.",
+    "shots": [
+     {
+      "photo": "products_ds/beautilook/07.jpg"
+     },
+     {
+      "photo": "products_ds/beautilook/06.jpg"
+     }
+    ],
+    "cap_y": 1390
+   },
+   {
+    "v": "f",
+    "say": "नब्बे दिन का हर्बल प्रोग्राम, मेटाबॉलिज़्म और पाचन के सपोर्ट के लिए। असर सबका अलग होता है।",
+    "txt": "*90 din ka herbal program, *metabolism aur *pachan ke support ke liye. Asar sabka alag.",
+    "shots": [
+     {
+      "photo": "products_ds/beautilook/01.jpg"
+     },
+     {
+      "clip": [
+       "IN_yoga_woman",
+       "IN_yoga_woman2",
+       "IN_yoga_man_garden",
+       "IN_namaste_women",
+       "IN_woman_namaste_smile"
+      ]
+     }
+    ],
+    "cap_y": 1390
+   },
+   {
+    "v": "f",
+    "say": "आपको भूख कब लगती है? कमेंट में बताइए, और ब्यूटी लिखिए!",
+    "txt": "Aapko bhookh *kab lagti hai? Comment mein batao, aur *BEAUTI likho!",
+    "shots": [
+     {
+      "clip": [
+       "IN_woman_present"
+      ]
+     },
+     {
+      "clip": [
+       "IN_woman_talk"
+      ]
+     }
+    ],
+    "big": [
+     "COMMENT KARO",
+     "*BEAUTI"
+    ],
+    "big_y": 1000,
+    "big_size": 100,
+    "cap_y": 1390,
+    "dm": "DM NOW  •  BEAUTI",
+    "small": "Yeh ek wellness product hai. Results alag-alag ho sakte hain."
+   }
+  ],
+  "style": "viral",
+  "rate": "+8%",
+  "music": [
+   148,
+   614,
+   871
+  ],
+  "end_card": "end_beautilook",
+  "end_say": "फील गुड, लुक गुड, लिव बेटर!",
+  "end_cap": "Feel Good, Look Good, Live Better!",
+  "end_pad": 1.0
+ },
+ {
+  "name": "u01b_beauti_skeptic",
+  "scenes": [
+   {
+    "v": "m",
+    "say": "आयुर्वेदिक गोलियों से कुछ नहीं होता, सब मार्केटिंग है!",
+    "txt": "Ayurvedic goliyon se *kuch nahi hota, sab *marketing hai!",
+    "shots": [
+     {
+      "clip": [
+       "IN_man_no"
+      ]
+     },
+     {
+      "clip": [
+       "IN_man_point_up"
+      ]
+     }
+    ],
+    "big": [
+     "AYURVEDIC",
+     "*SIRF MARKETING?"
+    ],
+    "big_y": 1000,
+    "big_size": 100,
+    "cap_y": 1400
+   },
+   {
+    "v": "f",
+    "say": "ठीक है। पहले बताओ, वज़न बढ़ने की वजहें कितनी होती हैं?",
+    "txt": "Theek hai. Pehle batao, *weight badhne ki *wajah kitni hoti hain?",
+    "shots": [
+     {
+      "clip": [
+       "IN_woman_present"
+      ]
+     },
+     {
+      "clip": [
+       "IN_woman_talk"
+      ]
+     }
+    ]
+   },
+   {
+    "v": "m",
+    "say": "बस ज़्यादा खाना, और क्या!",
+    "txt": "Bas *zyada khana, aur kya!",
+    "shots": [
+     {
+      "clip": [
+       "IN_man_think"
+      ]
+     }
+    ]
+   },
+   {
+    "v": "f",
+    "say": "नहीं। पाँच वजहें: धीमा मेटाबॉलिज़्म, तनाव, बैठे रहना, पोषण की कमी, और हार्मोन।",
+    "txt": "Nahi. *5 wajah: *metabolism, *tension, *baithna, *poshan ki kami, *hormone.",
+    "shots": [
+     {
+      "clip": [
+       "IN_office_woman",
+       "IN_office_man_think",
+       "IN_teen_laptop"
+      ]
+     },
+     {
+      "clip": [
+       "IN_yoga_woman",
+       "IN_yoga_woman2",
+       "IN_yoga_man_garden",
+       "IN_namaste_women",
+       "IN_woman_namaste_smile"
+      ]
+     },
+     {
+      "clip": [
+       "IN_kitchen_woman",
+       "IN_kitchen_woman2",
+       "IN_kitchen_stove"
+      ]
+     }
+    ]
+   },
+   {
+    "v": "f",
+    "say": "ब्यूटीलुक इसी मेटाबॉलिज़्म और पाचन को सपोर्ट करने वाला हर्बल प्रोग्राम है। जादू नहीं, रूटीन।",
+    "txt": "Beautilook *metabolism aur *pachan ko support karne wala *herbal program hai. Jaadu nahi, *routine.",
+    "shots": [
+     {
+      "photo": "products_ds/beautilook/06.jpg"
+     },
+     {
+      "photo": "products_ds/beautilook/07.jpg"
+     }
+    ],
+    "cap_y": 1390
+   },
+   {
+    "v": "m",
+    "say": "ठीक है, मैं रूटीन समझता हूँ। आप भी ब्यूटी लिखिए!",
+    "txt": "Theek hai, main *routine samajhta hoon. Aap bhi *BEAUTI likho!",
+    "shots": [
+     {
+      "clip": [
+       "IN_man_excited"
+      ]
+     },
+     {
+      "clip": [
+       "IN_man_namaste"
+      ]
+     }
+    ],
+    "big": [
+     "COMMENT KARO",
+     "*BEAUTI"
+    ],
+    "big_y": 1000,
+    "big_size": 100,
+    "cap_y": 1390,
+    "dm": "DM NOW  •  BEAUTI",
+    "small": "Yeh ek wellness product hai. Results alag-alag ho sakte hain."
+   }
+  ],
+  "style": "viral",
+  "rate": "+8%",
+  "music": [
+   148,
+   614,
+   871
+  ],
+  "end_card": "end_beautilook",
+  "end_say": "फील गुड, लुक गुड, लिव बेटर!",
+  "end_cap": "Feel Good, Look Good, Live Better!",
+  "end_pad": 1.0
+ },
+ {
+  "name": "u02a_slimtea_confess",
+  "scenes": [
+   {
+    "v": "m",
+    "say": "मैं दिन में पाँच कप चीनी वाली चाय पीता था, और कहता था, थोड़ी सी है!",
+    "txt": "Din mein *5 cup *cheeni wali chai, aur bolta tha, *thodi si hai!",
+    "shots": [
+     {
+      "clip": [
+       "IN_man_shock"
+      ]
+     },
+     {
+      "clip": [
+       "IN_chai_kolkata",
+       "IN_chai_cup_clay",
+       "IN_chai_pour_clay",
+       "IN_chai_stove",
+       "IN_chai_brass"
+      ]
+     }
+    ],
+    "big": [
+     "5 CUP CHAI",
+     "*ROZ?"
+    ],
+    "big_y": 1000,
+    "big_size": 100,
+    "cap_y": 1400
+   },
+   {
+    "v": "m",
+    "say": "चाय छोड़नी मुश्किल थी। तो सवाल बदला: चाय को ही हल्का बना लें तो?",
+    "txt": "Chai chhodna mushkil tha. Sawal badla: chai ko hi *halka bana len to?",
+    "shots": [
+     {
+      "clip": [
+       "IN_chai_kolkata",
+       "IN_chai_cup_clay",
+       "IN_chai_pour_clay",
+       "IN_chai_stove",
+       "IN_chai_brass"
+      ]
+     },
+     {
+      "clip": [
+       "IN_kitchen_woman",
+       "IN_kitchen_woman2",
+       "IN_kitchen_stove"
+      ]
+     }
+    ]
+   },
+   {
+    "v": "m",
+    "say": "ऊपर से दिन भर बैठे रहना। वही पुरानी कहानी।",
+    "txt": "Upar se *din bhar baithna. *Wahi purani kahani.",
+    "shots": [
+     {
+      "clip": [
+       "IN_office_woman",
+       "IN_office_man_think",
+       "IN_teen_laptop"
+      ]
+     },
+     {
+      "clip": [
+       "IN_elder_phone",
+       "IN_teen_laptop"
+      ]
+     }
+    ]
+   },
+   {
+    "v": "m",
+    "say": "स्लिम टी में छह जड़ी-बूटियाँ: हिबिस्कस, सौंफ, दालचीनी, हल्दी, मुलेठी, अदरक।",
+    "txt": "Slim Tea mein *6 herbs: hibiscus, saunf, dalchini, haldi, mulethi, adrak.",
+    "shots": [
+     {
+      "photo": "products_ds/slim_tea/05.jpg"
+     },
+     {
+      "clip": [
+       "woman-cutting-herbs-in-the-kitchen",
+       "farmers-market-display-of-fresh-herbs",
+       "chopping-up-herbs",
+       "adding-herbs-to-a-bowl"
+      ]
+     }
+    ],
+    "cap_y": 1390
+   },
+   {
+    "v": "m",
+    "say": "एक चम्मच गर्म पानी में डालिए, छानिए, चुस्की लीजिए। कैफीन-फ्री।",
+    "txt": "*1 chammach garam paani mein, chhaniye, *chuski lo. *Caffeine-free.",
+    "shots": [
+     {
+      "photo": "products_ds/slim_tea/04.jpg"
+     },
+     {
+      "photo": "products_ds/slim_tea/07.jpg"
+     }
+    ],
+    "cap_y": 1390
+   },
+   {
+    "v": "m",
+    "say": "आप दिन में कितने कप पीते हैं? कमेंट कीजिए, स्लिम लिखिए!",
+    "txt": "Aap din mein *kitne cup piyo? Comment karo, *SLIM likho!",
+    "shots": [
+     {
+      "clip": [
+       "IN_man_excited"
+      ]
+     },
+     {
+      "clip": [
+       "drinking-tea-on-a-cool-morning"
+      ]
+     }
+    ],
+    "big": [
+     "COMMENT KARO",
+     "*SLIM"
+    ],
+    "big_y": 1000,
+    "big_size": 100,
+    "cap_y": 1390,
+    "dm": "DM NOW  •  SLIM",
+    "small": "Yeh ek wellness product hai. Results alag-alag ho sakte hain."
+   }
+  ],
+  "style": "viral",
+  "rate": "+8%",
+  "music": [
+   148,
+   614,
+   871
+  ],
+  "end_card": "end_beautilook",
+  "end_say": "फील गुड, लुक गुड, लिव बेटर!",
+  "end_cap": "Feel Good, Look Good, Live Better!",
+  "end_pad": 1.0
+ },
+ {
+  "name": "u02b_slimtea_skeptic",
+  "scenes": [
+   {
+    "v": "f",
+    "say": "स्लिम टी पीने से वज़न अपने आप घट जाता है, है ना?",
+    "txt": "Slim Tea peene se *weight apne aap ghat jaata hai, hai na?",
+    "shots": [
+     {
+      "clip": [
+       "IN_woman_shrug"
+      ]
+     },
+     {
+      "clip": [
+       "IN_chai_kolkata",
+       "IN_chai_cup_clay",
+       "IN_chai_pour_clay",
+       "IN_chai_stove",
+       "IN_chai_brass"
+      ]
+     }
+    ],
+    "big": [
+     "SLIM TEA =",
+     "*PATLA?"
+    ],
+    "big_y": 1000,
+    "big_size": 100,
+    "cap_y": 1400
+   },
+   {
+    "v": "m",
+    "say": "नहीं! कोई भी चाय अकेले वज़न नहीं घटाती।",
+    "txt": "*Nahi! Koi bhi chai *akele weight nahi ghatati.",
+    "shots": [
+     {
+      "clip": [
+       "IN_man_no"
+      ]
+     },
+     {
+      "clip": [
+       "IN_man_point_up"
+      ]
+     }
+    ]
+   },
+   {
+    "v": "f",
+    "say": "तो फिर फ़ायदा क्या है?",
+    "txt": "To phir *fayda kya hai?",
+    "shots": [
+     {
+      "clip": [
+       "IN_woman_talk"
+      ]
+     }
+    ]
+   },
+   {
+    "v": "m",
+    "say": "ये छह जड़ी-बूटियों वाली हल्की चाय है। चीनी वाली चाय की जगह एक बेहतर आदत।",
+    "txt": "Ye *6 herbs wali halki chai hai. *Cheeni wali chai ki jagah *behtar aadat.",
+    "shots": [
+     {
+      "photo": "products_ds/slim_tea/01.jpg"
+     },
+     {
+      "photo": "products_ds/slim_tea/05.jpg"
+     }
+    ],
+    "cap_y": 1390
+   },
+   {
+    "v": "f",
+    "say": "संतुलित खाना और रोज़ की सैर के साथ ये रूटीन का हिस्सा बनती है। कैफीन-फ्री भी है।",
+    "txt": "*Balanced khana aur *roz ki sair ke saath ye *routine ka hissa hai. *Caffeine-free.",
+    "shots": [
+     {
+      "photo": "products_ds/slim_tea/07.jpg"
+     },
+     {
+      "clip": [
+       "IN_couple_walk_street",
+       "IN_couple_walk_hands",
+       "IN_woman_walk_lake",
+       "IN_elders_bench_sunset"
+      ]
+     }
+    ],
+    "cap_y": 1390
+   },
+   {
+    "v": "f",
+    "say": "आप चाय में चीनी कितनी लेते हैं? कमेंट कीजिए, स्लिम लिखिए!",
+    "txt": "Aap chai mein *cheeni kitni lete ho? Comment karo, *SLIM likho!",
+    "shots": [
+     {
+      "clip": [
+       "IN_woman_present"
+      ]
+     },
+     {
+      "clip": [
+       "IN_kitchen_woman",
+       "IN_kitchen_woman2",
+       "IN_kitchen_stove"
+      ]
+     }
+    ],
+    "big": [
+     "COMMENT KARO",
+     "*SLIM"
+    ],
+    "big_y": 1000,
+    "big_size": 100,
+    "cap_y": 1390,
+    "dm": "DM NOW  •  SLIM",
+    "small": "Yeh ek wellness product hai. Results alag-alag ho sakte hain."
+   }
+  ],
+  "style": "viral",
+  "rate": "+8%",
+  "music": [
+   148,
+   614,
+   871
+  ],
+  "end_card": "end_beautilook",
+  "end_say": "फील गुड, लुक गुड, लिव बेटर!",
+  "end_cap": "Feel Good, Look Good, Live Better!",
+  "end_pad": 1.0
+ },
+ {
+  "name": "u03a_tulsi_confess",
+  "scenes": [
+   {
+    "v": "f",
+    "say": "दादी रोज़ सुबह तुलसी चबाने को कहती थीं, और मैं हँसती थी!",
+    "txt": "Dadi roz subah *tulsi chabane ko kehti thi, aur main *hansti thi!",
+    "shots": [
+     {
+      "clip": [
+       "IN_woman_shrug"
+      ]
+     },
+     {
+      "clip": [
+       "IN_elder_face",
+       "IN_elder_woman_swing",
+       "IN_elders_bench_sunset"
+      ]
+     }
+    ],
+    "big": [
+     "DADI KI BAAT",
+     "*TULSI"
+    ],
+    "big_y": 1000,
+    "big_size": 100,
+    "cap_y": 1400
+   },
+   {
+    "v": "f",
+    "say": "अब समझ आया, वो आदत यूँ ही नहीं थी। एक मिनट रुकिए।",
+    "txt": "Ab samajh aaya, wo *aadat yun hi nahi thi. *Ek minute ruko.",
+    "shots": [
+     {
+      "clip": [
+       "IN_elder_face",
+       "IN_elder_woman_swing",
+       "IN_elders_bench_sunset"
+      ]
+     },
+     {
+      "clip": [
+       "IN_herb_grind",
+       "IN_chai_stove",
+       "IN_chai_cup_clay"
+      ]
+     }
+    ]
+   },
+   {
+    "v": "f",
+    "say": "आज पत्ते लाना, तोड़ना, धोना, इतना समय किसके पास है?",
+    "txt": "Aaj *patte laana, todna, dhona, itna *time kiske paas hai?",
+    "shots": [
+     {
+      "clip": [
+       "IN_office_woman",
+       "IN_office_man_think",
+       "IN_teen_laptop"
+      ]
+     },
+     {
+      "clip": [
+       "IN_kitchen_woman",
+       "IN_kitchen_woman2",
+       "IN_kitchen_stove"
+      ]
+     }
+    ]
+   },
+   {
+    "v": "f",
+    "say": "तुलसी ड्रॉप्स में तुलसी की पाँच किस्में हैं: श्याम, राम, वन, अर्जक और कपूर।",
+    "txt": "Tulsi Drops mein *5 kisme: shyam, ram, van, arjak, kapoor.",
+    "shots": [
+     {
+      "photo": "products_ds/tulsi_drops/05.jpg"
+     },
+     {
+      "photo": "products_ds/tulsi_drops/01.jpg"
+     }
+    ],
+    "cap_y": 1390
+   },
+   {
+    "v": "f",
+    "say": "पैक के हिसाब से: बड़े चार बूँद, बच्चे दो बूँद, पानी में, दिन में दो बार।",
+    "txt": "Pack ke hisaab se: *bade 4 boond, *bachche 2 boond, paani mein, *din mein 2 baar.",
+    "shots": [
+     {
+      "photo": "products_ds/tulsi_drops/02.jpg"
+     },
+     {
+      "photo": "products_ds/tulsi_drops/07.jpg"
+     }
+    ],
+    "cap_y": 1390
+   },
+   {
+    "v": "f",
+    "say": "आपके घर में तुलसी की आदत कौन निभाता है? कमेंट कीजिए, तुलसी लिखिए!",
+    "txt": "Aapke ghar mein *tulsi ki aadat kaun nibhata hai? Comment karo, *TULSI likho!",
+    "shots": [
+     {
+      "clip": [
+       "IN_woman_present"
+      ]
+     },
+     {
+      "clip": [
+       "IN_couple_walk_street",
+       "IN_couple_walk_hands",
+       "IN_woman_walk_lake",
+       "IN_elders_bench_sunset"
+      ]
+     }
+    ],
+    "big": [
+     "COMMENT KARO",
+     "*TULSI"
+    ],
+    "big_y": 1000,
+    "big_size": 100,
+    "cap_y": 1390,
+    "dm": "DM NOW  •  TULSI",
+    "small": "Yeh ek wellness product hai. Results alag-alag ho sakte hain."
+   }
+  ],
+  "style": "viral",
+  "rate": "+8%",
+  "music": [
+   148,
+   614,
+   871
+  ],
+  "end_card": "end_beautilook",
+  "end_say": "फील गुड, लुक गुड, लिव बेटर!",
+  "end_cap": "Feel Good, Look Good, Live Better!",
+  "end_pad": 1.0
+ },
+ {
+  "name": "u03b_tulsi_skeptic",
+  "scenes": [
+   {
+    "v": "m",
+    "say": "तुलसी की बूँदें? पत्ते खा लो, क्या ज़रूरत है!",
+    "txt": "Tulsi ki boondein? *Patte kha lo, kya *zaroorat hai!",
+    "shots": [
+     {
+      "clip": [
+       "IN_man_point_up"
+      ]
+     },
+     {
+      "clip": [
+       "IN_man_no"
+      ]
+     }
+    ],
+    "big": [
+     "TULSI DROPS?",
+     "*PATTE KAAFI?"
+    ],
+    "big_y": 1000,
+    "big_size": 100,
+    "cap_y": 1400
+   },
+   {
+    "v": "f",
+    "say": "पत्ते बहुत अच्छे हैं! पर रोज़ ताज़े मिलना, हर किस्म मिलना, आसान नहीं।",
+    "txt": "Patte *bahut achhe hain! Par *roz taaze milna, *har kism milna, aasan nahi.",
+    "shots": [
+     {
+      "clip": [
+       "IN_woman_present"
+      ]
+     },
+     {
+      "clip": [
+       "woman-cutting-herbs-in-the-kitchen",
+       "farmers-market-display-of-fresh-herbs",
+       "chopping-up-herbs",
+       "adding-herbs-to-a-bowl"
+      ]
+     }
+    ]
+   },
+   {
+    "v": "f",
+    "say": "तुलसी ड्रॉप्स पाँच तरह की तुलसी का सुविधाजनक रूप है।",
+    "txt": "Tulsi Drops *5 tarah ki tulsi ka *suvidhajanak roop hai.",
+    "shots": [
+     {
+      "photo": "products_ds/tulsi_drops/05.jpg"
+     },
+     {
+      "photo": "products_ds/tulsi_drops/07.jpg"
+     }
+    ],
+    "cap_y": 1390
+   },
+   {
+    "v": "f",
+    "say": "पानी में डालिए और पी लीजिए। बड़े चार बूँद, दिन में दो बार, पैक के हिसाब से।",
+    "txt": "Paani mein daaliye aur *pee lijiye. *Bade 4 boond, din mein 2 baar, *pack ke hisaab se.",
+    "shots": [
+     {
+      "photo": "products_ds/tulsi_drops/02.jpg"
+     },
+     {
+      "clip": [
+       "woman-drinks-water-from-her-glass",
+       "woman-drinks-from-water-bottle",
+       "silhouette-of-man-drinking-water"
+      ]
+     }
+    ],
+    "cap_y": 1390
+   },
+   {
+    "v": "m",
+    "say": "ठीक है, पत्ते भी अच्छे, और सुविधा के लिए बूँदें भी। समझ आया।",
+    "txt": "Theek hai, *patte bhi achhe, aur *suvidha ke liye boondein bhi. Samajh aaya.",
+    "shots": [
+     {
+      "clip": [
+       "IN_man_think"
+      ]
+     },
+     {
+      "clip": [
+       "IN_man_excited"
+      ]
+     }
+    ]
+   },
+   {
+    "v": "f",
+    "say": "आप सुबह तुलसी लेते हैं? कमेंट कीजिए, तुलसी लिखिए!",
+    "txt": "Aap subah *tulsi lete ho? Comment karo, *TULSI likho!",
+    "shots": [
+     {
+      "clip": [
+       "IN_woman_talk"
+      ]
+     },
+     {
+      "clip": [
+       "IN_couple_walk_street",
+       "IN_couple_walk_hands",
+       "IN_woman_walk_lake",
+       "IN_elders_bench_sunset"
+      ]
+     }
+    ],
+    "big": [
+     "COMMENT KARO",
+     "*TULSI"
+    ],
+    "big_y": 1000,
+    "big_size": 100,
+    "cap_y": 1390,
+    "dm": "DM NOW  •  TULSI",
+    "small": "Yeh ek wellness product hai. Results alag-alag ho sakte hain."
+   }
+  ],
+  "style": "viral",
+  "rate": "+8%",
+  "music": [
+   148,
+   614,
+   871
+  ],
+  "end_card": "end_beautilook",
+  "end_say": "फील गुड, लुक गुड, लिव बेटर!",
+  "end_cap": "Feel Good, Look Good, Live Better!",
+  "end_pad": 1.0
+ },
+ {
+  "name": "u04a_berry_confess",
+  "scenes": [
+   {
+    "v": "m",
+    "say": "सुबह उठते ही मेरी पहली चीज़ थी चाय, और कुछ नहीं!",
+    "txt": "Subah uthte hi meri *pehli cheez thi *chai, aur kuch nahi!",
+    "shots": [
+     {
+      "clip": [
+       "IN_man_stare"
+      ]
+     },
+     {
+      "clip": [
+       "IN_chai_kolkata",
+       "IN_chai_cup_clay",
+       "IN_chai_pour_clay",
+       "IN_chai_stove",
+       "IN_chai_brass"
+      ]
+     }
+    ],
+    "big": [
+     "SUBAH KI",
+     "*PEHLI CHEEZ?"
+    ],
+    "big_y": 1000,
+    "big_size": 100,
+    "cap_y": 1400
+   },
+   {
+    "v": "m",
+    "say": "दिन की शुरुआत में शरीर को क्या दे रहा हूँ, ये मैंने कभी सोचा ही नहीं।",
+    "txt": "Din ki shuruaat mein *body ko kya de raha hoon, ye kabhi *socha hi nahi.",
+    "shots": [
+     {
+      "clip": [
+       "waking-up-and-drinking-coffee",
+       "male-office-worker-yawning"
+      ]
+     },
+     {
+      "clip": [
+       "morning-coffee",
+       "coffee-and-music-in-the-morning"
+      ]
+     }
+    ]
+   },
+   {
+    "v": "m",
+    "say": "भागदौड़, देर से उठना, और नाश्ता भी छूट जाना। जाना-पहचाना लगता है?",
+    "txt": "*Bhaagdaud, der se uthna, aur *naashta bhi chhoot jaana. *Jaana-pehchana?",
+    "shots": [
+     {
+      "clip": [
+       "IN_office_woman",
+       "IN_office_man_think",
+       "IN_teen_laptop"
+      ]
+     },
+     {
+      "clip": [
+       "IN_elder_phone",
+       "IN_teen_laptop"
+      ]
+     }
+    ]
+   },
+   {
+    "v": "m",
+    "say": "बेरी वेलनेस ड्रिंक में एकाई, ब्लूबेरी, गोजी, एल्डरबेरी, एलोवेरा और शहद है।",
+    "txt": "Berry Wellness Drink mein *acai, blueberry, goji, elderberry, aloe aur *shahad.",
+    "shots": [
+     {
+      "photo": "products/berry/07.jpg"
+     },
+     {
+      "photo": "products/berry/01.jpg"
+     }
+    ],
+    "cap_y": 1390
+   },
+   {
+    "v": "m",
+    "say": "तीस मिलीलीटर पानी में मिलाइए, सुबह खाली पेट। रूटीन का हिस्सा, दवा नहीं।",
+    "txt": "*30 ml paani mein milaiye, *subah khaali pet. *Routine ka hissa, dawai nahi.",
+    "shots": [
+     {
+      "photo": "products/berry/02.jpg"
+     },
+     {
+      "clip": [
+       "woman-drinks-water-from-her-glass",
+       "woman-drinks-from-water-bottle",
+       "silhouette-of-man-drinking-water"
+      ]
+     }
+    ],
+    "cap_y": 1390
+   },
+   {
+    "v": "m",
+    "say": "आप सुबह सबसे पहले क्या लेते हैं? कमेंट कीजिए, बेरी लिखिए!",
+    "txt": "Aap subah *sabse pehle kya lete ho? Comment karo, *BERRY likho!",
+    "shots": [
+     {
+      "clip": [
+       "IN_man_excited"
+      ]
+     },
+     {
+      "clip": [
+       "a-woman-choosing-fruit",
+       "blending-a-fruit-smoothie",
+       "fresh-sliced-fruit"
+      ]
+     }
+    ],
+    "big": [
+     "COMMENT KARO",
+     "*BERRY"
+    ],
+    "big_y": 1000,
+    "big_size": 100,
+    "cap_y": 1390,
+    "dm": "DM NOW  •  BERRY",
+    "small": "Yeh ek wellness product hai. Results alag-alag ho sakte hain."
+   }
+  ],
+  "style": "viral",
+  "rate": "+8%",
+  "music": [
+   148,
+   614,
+   871
+  ],
+  "end_card": "end_beautilook",
+  "end_say": "फील गुड, लुक गुड, लिव बेटर!",
+  "end_cap": "Feel Good, Look Good, Live Better!",
+  "end_pad": 1.0
+ },
+ {
+  "name": "u04b_berry_skeptic",
+  "scenes": [
+   {
+    "v": "f",
+    "say": "ड्रिंक तो सब एक जैसे होते हैं, है ना?",
+    "txt": "Drink to sab *ek jaise hote hain, hai na?",
+    "shots": [
+     {
+      "clip": [
+       "IN_woman_shrug"
+      ]
+     },
+     {
+      "clip": [
+       "a-woman-choosing-fruit",
+       "blending-a-fruit-smoothie",
+       "fresh-sliced-fruit"
+      ]
+     }
+    ],
+    "big": [
+     "SAB DRINK",
+     "*EK JAISE?"
+    ],
+    "big_y": 1000,
+    "big_size": 100,
+    "cap_y": 1400
+   },
+   {
+    "v": "m",
+    "say": "लेबल पढ़ना शुरू कीजिए। बेरी वेलनेस ड्रिंक में एकाई, ब्लूबेरी, गोजी, एल्डरबेरी है।",
+    "txt": "*Label padhna shuru karo. Berry Drink mein *acai, blueberry, goji, elderberry.",
+    "shots": [
+     {
+      "photo": "products/berry/07.jpg"
+     },
+     {
+      "photo": "products/berry/01.jpg"
+     }
+    ],
+    "cap_y": 1390
+   },
+   {
+    "v": "f",
+    "say": "और पीना कैसे है? दवा है क्या?",
+    "txt": "Aur *peena kaise hai? *Dawai hai kya?",
+    "shots": [
+     {
+      "clip": [
+       "IN_woman_talk"
+      ]
+     }
+    ]
+   },
+   {
+    "v": "m",
+    "say": "तीस मिलीलीटर पानी में, सुबह खाली पेट। ये वेलनेस ड्रिंक है, दवा नहीं।",
+    "txt": "*30 ml paani mein, *subah khaali pet. Ye *wellness drink hai, *dawai nahi.",
+    "shots": [
+     {
+      "photo": "products/berry/02.jpg"
+     },
+     {
+      "clip": [
+       "woman-drinks-water-from-her-glass",
+       "woman-drinks-from-water-bottle",
+       "silhouette-of-man-drinking-water"
+      ]
+     }
+    ],
+    "cap_y": 1390
+   },
+   {
+    "v": "m",
+    "say": "असर सबका अलग होता है। रोज़ की रूटीन ही असली चीज़ है।",
+    "txt": "*Asar sabka alag hota hai. *Roz ki routine hi *asli cheez hai.",
+    "shots": [
+     {
+      "photo": "products/berry/01.jpg"
+     },
+     {
+      "clip": [
+       "a-woman-choosing-fruit",
+       "blending-a-fruit-smoothie",
+       "fresh-sliced-fruit"
+      ]
+     }
+    ],
+    "cap_y": 1390
+   },
+   {
+    "v": "f",
+    "say": "आप सुबह क्या पीते हैं? कमेंट कीजिए, बेरी लिखिए!",
+    "txt": "Aap subah *kya peete ho? Comment karo, *BERRY likho!",
+    "shots": [
+     {
+      "clip": [
+       "IN_woman_present"
+      ]
+     },
+     {
+      "clip": [
+       "woman-drinks-water-from-her-glass",
+       "woman-drinks-from-water-bottle",
+       "silhouette-of-man-drinking-water"
+      ]
+     }
+    ],
+    "big": [
+     "COMMENT KARO",
+     "*BERRY"
+    ],
+    "big_y": 1000,
+    "big_size": 100,
+    "cap_y": 1390,
+    "dm": "DM NOW  •  BERRY",
+    "small": "Yeh ek wellness product hai. Results alag-alag ho sakte hain."
+   }
+  ],
+  "style": "viral",
+  "rate": "+8%",
+  "music": [
+   148,
+   614,
+   871
+  ],
+  "end_card": "end_beautilook",
+  "end_say": "फील गुड, लुक गुड, लिव बेटर!",
+  "end_cap": "Feel Good, Look Good, Live Better!",
+  "end_pad": 1.0
+ },
+ {
+  "name": "u05a_protein_confess",
+  "scenes": [
+   {
+    "v": "f",
+    "say": "मेरी थाली में रोटी-चावल पूरा था, पर प्रोटीन? ये मैंने कभी गिना ही नहीं!",
+    "txt": "Meri thaali mein roti-chawal poora tha, par *protein? Kabhi *ginna hi nahi!",
+    "shots": [
+     {
+      "clip": [
+       "IN_woman_shrug"
+      ]
+     },
+     {
+      "clip": [
+       "IN_family_table",
+       "IN_thali_close",
+       "IN_man_table",
+       "IN_boy_eat",
+       "IN_curry_dish"
+      ]
+     }
+    ],
+    "big": [
+     "THAALI MEIN",
+     "*PROTEIN KITNA?"
+    ],
+    "big_y": 1000,
+    "big_size": 100,
+    "cap_y": 1400
+   },
+   {
+    "v": "f",
+    "say": "और मुझे लगता था, प्रोटीन तो बस जिम वालों का मामला है।",
+    "txt": "Aur mujhe lagta tha, protein *bas gym walon ka *mamla hai.",
+    "shots": [
+     {
+      "clip": [
+       "people-running-on-treadmills",
+       "woman-doing-warm-up-exercises",
+       "bodybuilder"
+      ]
+     },
+     {
+      "clip": [
+       "woman-out-for-a-run",
+       "man-and-woman-jogging",
+       "runner-training-in-a-park"
+      ]
+     }
+    ]
+   },
+   {
+    "v": "f",
+    "say": "दाल, पनीर, दूध, ये अच्छे स्रोत हैं। पर रोज़ की ज़रूरत पूरी करना, कभी मुश्किल होता है।",
+    "txt": "*Dal, paneer, doodh achhe sources hain. Par *roz ki zaroorat *poori karna, kabhi mushkil.",
+    "shots": [
+     {
+      "clip": [
+       "IN_kitchen_woman",
+       "IN_kitchen_woman2",
+       "IN_kitchen_stove"
+      ]
+     },
+     {
+      "clip": [
+       "IN_family_table",
+       "IN_thali_close",
+       "IN_man_table",
+       "IN_boy_eat",
+       "IN_curry_dish"
+      ]
+     },
+     {
+      "clip": [
+       "IN_office_woman",
+       "IN_office_man_think",
+       "IN_teen_laptop"
+      ]
+     }
+    ]
+   },
+   {
+    "v": "f",
+    "say": "टीमएक्स प्रोटीन पाउडर: चॉकलेट फ़्लेवर, पैंतीस प्रतिशत प्रोटीन, और शुगर-फ़्री।",
+    "txt": "Teamex Protein Powder: *chocolate flavour, *35% protein, aur *sugar-free.",
+    "shots": [
+     {
+      "photo": "products_ds/protein_powder/06.jpg"
+     },
+     {
+      "photo": "products_ds/protein_powder/05.jpg"
+     }
+    ],
+    "cap_y": 1390
+   },
+   {
+    "v": "f",
+    "say": "गुनगुना पानी या दूध लीजिए, पाउडर लेबल के हिसाब से डालिए, और अच्छे से शेक कीजिए।",
+    "txt": "*Gunguna paani ya doodh, powder *label ke hisaab se, aur *achhe se shake.",
+    "shots": [
+     {
+      "photo": "products_ds/protein_powder/02.jpg"
+     },
+     {
+      "clip": [
+       "milk-being-poured",
+       "continuous-stream-of-pristine-white-milk"
+      ]
+     }
+    ],
+    "cap_y": 1390
+   },
+   {
+    "v": "f",
+    "say": "आप रोज़ कितना प्रोटीन लेते हैं? पता नहीं? कमेंट कीजिए, प्रोटीन लिखिए!",
+    "txt": "Aap roz *kitna protein lete ho? Pata nahi? Comment karo, *PROTEIN likho!",
+    "shots": [
+     {
+      "clip": [
+       "IN_woman_present"
+      ]
+     },
+     {
+      "clip": [
+       "IN_woman_talk"
+      ]
+     }
+    ],
+    "big": [
+     "COMMENT KARO",
+     "*PROTEIN"
+    ],
+    "big_y": 1000,
+    "big_size": 100,
+    "cap_y": 1390,
+    "dm": "DM NOW  •  PROTEIN",
+    "small": "Yeh ek wellness product hai. Results alag-alag ho sakte hain."
+   }
+  ],
+  "style": "viral",
+  "rate": "+8%",
+  "music": [
+   148,
+   614,
+   871
+  ],
+  "end_card": "end_beautilook",
+  "end_say": "फील गुड, लुक गुड, लिव बेटर!",
+  "end_cap": "Feel Good, Look Good, Live Better!",
+  "end_pad": 1.0
+ },
+ {
+  "name": "u05b_protein_skeptic",
+  "scenes": [
+   {
+    "v": "m",
+    "say": "प्रोटीन पाउडर तो सिर्फ़ जिम वाले लेते हैं, हमें क्या!",
+    "txt": "Protein powder to *sirf gym wale lete hain, *humein kya!",
+    "shots": [
+     {
+      "clip": [
+       "IN_man_no"
+      ]
+     },
+     {
+      "clip": [
+       "people-running-on-treadmills",
+       "woman-doing-warm-up-exercises",
+       "bodybuilder"
+      ]
+     }
+    ],
+    "big": [
+     "PROTEIN POWDER",
+     "*SIRF GYM WALON KA?"
+    ],
+    "big_y": 1000,
+    "big_size": 100,
+    "cap_y": 1400
+   },
+   {
+    "v": "f",
+    "say": "ज़रूरी नहीं। प्रोटीन हर किसी के रोज़ के खाने का हिस्सा है।",
+    "txt": "*Zaroori nahi. Protein *har kisi ke roz ke khane ka *hissa hai.",
+    "shots": [
+     {
+      "clip": [
+       "IN_woman_present"
+      ]
+     },
+     {
+      "clip": [
+       "IN_woman_talk"
+      ]
+     }
+    ]
+   },
+   {
+    "v": "m",
+    "say": "पर हम दाल-पनीर तो खाते हैं ना!",
+    "txt": "Par hum *dal-paneer to khaate hain na!",
+    "shots": [
+     {
+      "clip": [
+       "IN_man_point_up"
+      ]
+     }
+    ]
+   },
+   {
+    "v": "f",
+    "say": "वो अच्छे हैं, पर रोज़ पूरा करना आसान नहीं। पाउडर मदद के लिए है, खाने की जगह नहीं।",
+    "txt": "Wo *achhe hain, par *roz poora karna aasan nahi. Powder *madad ke liye, *khane ki jagah nahi.",
+    "shots": [
+     {
+      "photo": "products_ds/protein_powder/06.jpg"
+     },
+     {
+      "clip": [
+       "IN_family_table",
+       "IN_thali_close",
+       "IN_man_table",
+       "IN_boy_eat",
+       "IN_curry_dish"
+      ]
+     }
+    ],
+    "cap_y": 1390
+   },
+   {
+    "v": "f",
+    "say": "टीमएक्स प्रोटीन पाउडर: चॉकलेट, पैंतीस प्रतिशत प्रोटीन, शुगर-फ़्री।",
+    "txt": "Teamex Protein: *chocolate, *35% protein, *sugar-free.",
+    "shots": [
+     {
+      "photo": "products_ds/protein_powder/05.jpg"
+     },
+     {
+      "photo": "products_ds/protein_powder/01.jpg"
+     }
+    ],
+    "cap_y": 1390
+   },
+   {
+    "v": "m",
+    "say": "ठीक है, समझ आया। आप क्या सोचते हैं? कमेंट कीजिए, प्रोटीन लिखिए!",
+    "txt": "Theek hai, samajh aaya. Aap *kya sochte ho? Comment karo, *PROTEIN likho!",
+    "shots": [
+     {
+      "clip": [
+       "IN_man_excited"
+      ]
+     },
+     {
+      "clip": [
+       "IN_man_namaste"
+      ]
+     }
+    ],
+    "big": [
+     "COMMENT KARO",
+     "*PROTEIN"
+    ],
+    "big_y": 1000,
+    "big_size": 100,
+    "cap_y": 1390,
+    "dm": "DM NOW  •  PROTEIN",
+    "small": "Yeh ek wellness product hai. Results alag-alag ho sakte hain."
+   }
+  ],
+  "style": "viral",
+  "rate": "+8%",
+  "music": [
+   148,
+   614,
+   871
+  ],
+  "end_card": "end_beautilook",
+  "end_say": "फील गुड, लुक गुड, लिव बेटर!",
+  "end_cap": "Feel Good, Look Good, Live Better!",
+  "end_pad": 1.0
+ },
+ {
+  "name": "u06a_spirulina_confess",
+  "scenes": [
+   {
+    "v": "m",
+    "say": "हफ़्ते में एक बार सलाद खाकर मैं सोचता था, हरा पोषण पूरा!",
+    "txt": "Hafte mein *ek baar salad khaakar sochta tha, *hara poshan poora!",
+    "shots": [
+     {
+      "clip": [
+       "IN_man_think"
+      ]
+     },
+     {
+      "clip": [
+       "fresh-vegetables-on-a-wooden-board",
+       "chef-preparing-salad"
+      ]
+     }
+    ],
+    "big": [
+     "HARA POSHAN",
+     "*POORA?"
+    ],
+    "big_y": 1000,
+    "big_size": 100,
+    "cap_y": 1400
+   },
+   {
+    "v": "m",
+    "say": "सच ये है कि रोज़ की थाली में हरापन अक्सर कम पड़ जाता है।",
+    "txt": "Sach ye hai ki roz ki thaali mein *harapan *aksar kam pad jaata hai.",
+    "shots": [
+     {
+      "clip": [
+       "IN_family_table",
+       "IN_thali_close",
+       "IN_man_table",
+       "IN_boy_eat",
+       "IN_curry_dish"
+      ]
+     },
+     {
+      "clip": [
+       "fresh-vegetables-on-a-wooden-board",
+       "chef-preparing-salad"
+      ]
+     }
+    ]
+   },
+   {
+    "v": "m",
+    "say": "भागदौड़ में सलाद काटने का समय किसके पास है?",
+    "txt": "*Bhaagdaud mein salad kaatne ka *time kiske paas hai?",
+    "shots": [
+     {
+      "clip": [
+       "IN_office_woman",
+       "IN_office_man_think",
+       "IN_teen_laptop"
+      ]
+     },
+     {
+      "clip": [
+       "IN_elder_phone",
+       "IN_teen_laptop"
+      ]
+     }
+    ]
+   },
+   {
+    "v": "m",
+    "say": "स्पिरुलिना एक हरी शैवाल है, और ये टैबलेट रूप में आती है।",
+    "txt": "*Spirulina ek *hari shaival hai, aur *tablet roop mein aati hai.",
+    "shots": [
+     {
+      "photo": "products_ds/spirulina/06.jpg"
+     },
+     {
+      "photo": "products_ds/spirulina/07.jpg"
+     }
+    ],
+    "cap_y": 1390
+   },
+   {
+    "v": "m",
+    "say": "लेबल के हिसाब से दो टैबलेट नाश्ते के साथ, दो डिनर के साथ।",
+    "txt": "*Label ke hisaab se *2 tablet naashte ke saath, *2 dinner ke saath.",
+    "shots": [
+     {
+      "photo": "products_ds/spirulina/01.jpg"
+     },
+     {
+      "clip": [
+       "a-woman-choosing-fruit",
+       "blending-a-fruit-smoothie",
+       "fresh-sliced-fruit"
+      ]
+     }
+    ],
+    "cap_y": 1390
+   },
+   {
+    "v": "m",
+    "say": "आपकी थाली में हरा कितना है? कमेंट कीजिए, स्पिरु लिखिए!",
+    "txt": "Aapki thaali mein *hara kitna hai? Comment karo, *SPIRU likho!",
+    "shots": [
+     {
+      "clip": [
+       "IN_man_excited"
+      ]
+     },
+     {
+      "clip": [
+       "fresh-vegetables-on-a-wooden-board",
+       "chef-preparing-salad"
+      ]
+     }
+    ],
+    "big": [
+     "COMMENT KARO",
+     "*SPIRU"
+    ],
+    "big_y": 1000,
+    "big_size": 100,
+    "cap_y": 1390,
+    "dm": "DM NOW  •  SPIRU",
+    "small": "Yeh ek wellness product hai. Results alag-alag ho sakte hain."
+   }
+  ],
+  "style": "viral",
+  "rate": "+8%",
+  "music": [
+   148,
+   614,
+   871
+  ],
+  "end_card": "end_beautilook",
+  "end_say": "फील गुड, लुक गुड, लिव बेटर!",
+  "end_cap": "Feel Good, Look Good, Live Better!",
+  "end_pad": 1.0
+ },
+ {
+  "name": "u06b_spirulina_skeptic",
+  "scenes": [
+   {
+    "v": "f",
+    "say": "स्पिरुलिना? ये तो इंस्टाग्राम वालों का नया फ़ैशन है!",
+    "txt": "Spirulina? Ye to *Instagram walon ka naya *fashion hai!",
+    "shots": [
+     {
+      "clip": [
+       "IN_woman_shrug"
+      ]
+     },
+     {
+      "clip": [
+       "IN_woman_talk"
+      ]
+     }
+    ],
+    "big": [
+     "SPIRULINA",
+     "*BAS FASHION?"
+    ],
+    "big_y": 1000,
+    "big_size": 100,
+    "cap_y": 1400
+   },
+   {
+    "v": "m",
+    "say": "फ़ैशन नहीं, पर जादू भी नहीं। ये एक हरी शैवाल है, जिसका सप्लीमेंट बनता है।",
+    "txt": "*Fashion nahi, par *jaadu bhi nahi. Ye ek *hari shaival hai, jiska *supplement banta hai.",
+    "shots": [
+     {
+      "clip": [
+       "IN_man_point_up"
+      ]
+     },
+     {
+      "clip": [
+       "IN_man_ears"
+      ]
+     }
+    ]
+   },
+   {
+    "v": "m",
+    "say": "टीमएक्स स्पिरुलिना टैबलेट, साठ टैबलेट का पैक।",
+    "txt": "Teamex Spirulina Tablet, *60 tablet ka pack.",
+    "shots": [
+     {
+      "photo": "products_ds/spirulina/06.jpg"
+     },
+     {
+      "photo": "products_ds/spirulina/07.jpg"
+     }
+    ],
+    "cap_y": 1390
+   },
+   {
+    "v": "f",
+    "say": "और इसे लेना कैसे है? क्या ये सब्ज़ियों की जगह ले लेगा?",
+    "txt": "Aur *lena kaise hai? Kya ye *sabziyon ki jagah le lega?",
+    "shots": [
+     {
+      "clip": [
+       "IN_woman_present"
+      ]
+     },
+     {
+      "clip": [
+       "fresh-vegetables-on-a-wooden-board",
+       "chef-preparing-salad"
+      ]
+     }
+    ]
+   },
+   {
+    "v": "m",
+    "say": "नहीं, ये सप्लीमेंट है, खाने की जगह नहीं। लेबल के हिसाब से, नाश्ते और डिनर के साथ।",
+    "txt": "*Nahi, ye *supplement hai, *khane ki jagah nahi. *Label ke hisaab se, naashte aur dinner ke saath.",
+    "shots": [
+     {
+      "photo": "products_ds/spirulina/01.jpg"
+     },
+     {
+      "clip": [
+       "IN_family_table",
+       "IN_thali_close",
+       "IN_man_table",
+       "IN_boy_eat",
+       "IN_curry_dish"
+      ]
+     }
+    ],
+    "cap_y": 1390
+   },
+   {
+    "v": "f",
+    "say": "आप सप्लीमेंट लेते हैं? कमेंट कीजिए, स्पिरु लिखिए!",
+    "txt": "Aap *supplement lete ho? Comment karo, *SPIRU likho!",
+    "shots": [
+     {
+      "clip": [
+       "IN_woman_talk"
+      ]
+     },
+     {
+      "clip": [
+       "fresh-vegetables-on-a-wooden-board",
+       "chef-preparing-salad"
+      ]
+     }
+    ],
+    "big": [
+     "COMMENT KARO",
+     "*SPIRU"
+    ],
+    "big_y": 1000,
+    "big_size": 100,
+    "cap_y": 1390,
+    "dm": "DM NOW  •  SPIRU",
+    "small": "Yeh ek wellness product hai. Results alag-alag ho sakte hain."
+   }
+  ],
+  "style": "viral",
+  "rate": "+8%",
+  "music": [
+   148,
+   614,
+   871
+  ],
+  "end_card": "end_beautilook",
+  "end_say": "फील गुड, लुक गुड, लिव बेटर!",
+  "end_cap": "Feel Good, Look Good, Live Better!",
+  "end_pad": 1.0
+ },
+ {
+  "name": "u07a_seabuck_confess",
+  "scenes": [
+   {
+    "v": "f",
+    "say": "सर्दी आ गई, और मेरी इम्यूनिटी रूटीन? कल से शुरू!",
+    "txt": "Sardi aa gayi, aur meri *immunity routine? *Kal se shuru!",
+    "shots": [
+     {
+      "clip": [
+       "IN_woman_shrug"
+      ]
+     },
+     {
+      "clip": [
+       "IN_diya_kitchen"
+      ]
+     }
+    ],
+    "big": [
+     "KAL SE",
+     "*SHURU!"
+    ],
+    "big_y": 1000,
+    "big_size": 100,
+    "cap_y": 1400
+   },
+   {
+    "v": "f",
+    "say": "वो कल कभी आता ही नहीं। मुझे भी यही समझ आया।",
+    "txt": "Wo *kal kabhi aata hi nahi. Mujhe bhi *yahi samajh aaya.",
+    "shots": [
+     {
+      "clip": [
+       "IN_elder_face",
+       "IN_elder_woman_swing",
+       "IN_elders_bench_sunset"
+      ]
+     },
+     {
+      "clip": [
+       "IN_kitchen_woman",
+       "IN_kitchen_woman2",
+       "IN_kitchen_stove"
+      ]
+     }
+    ]
+   },
+   {
+    "v": "f",
+    "say": "काढ़ा बनाना, छानना, रोज़ सुबह। सच में मेहनत लगती है।",
+    "txt": "*Kaadha banana, chhanna, *roz subah. Sach mein *mehnat lagti hai.",
+    "shots": [
+     {
+      "clip": [
+       "IN_kitchen_woman",
+       "IN_kitchen_woman2",
+       "IN_kitchen_stove"
+      ]
+     },
+     {
+      "clip": [
+       "IN_herb_grind",
+       "IN_chai_stove",
+       "IN_chai_cup_clay"
+      ]
+     }
+    ]
+   },
+   {
+    "v": "f",
+    "say": "सी बकथॉर्न वेलनेस ड्रिंक में हिमालयन सी बकथॉर्न, हल्दी, अश्वगंधा, गिलोय और शतावरी है। चीनी अलग से नहीं।",
+    "txt": "Sea Buckthorn Drink mein *Himalayan sea buckthorn, haldi, ashwagandha, giloy, shatavari. *No added sugar.",
+    "shots": [
+     {
+      "photo": "products_ds/sea_buckthorn/07.jpg"
+     },
+     {
+      "photo": "products_ds/sea_buckthorn/06.jpg"
+     }
+    ],
+    "cap_y": 1390
+   },
+   {
+    "v": "f",
+    "say": "तीस मिलीलीटर ड्रिंक, तीस मिलीलीटर गुनगुना पानी, सुबह या शाम।",
+    "txt": "*30 ml drink, *30 ml gunguna paani, *subah ya shaam.",
+    "shots": [
+     {
+      "photo": "products_ds/sea_buckthorn/02.jpg"
+     },
+     {
+      "clip": [
+       "woman-drinks-water-from-her-glass",
+       "woman-drinks-from-water-bottle",
+       "silhouette-of-man-drinking-water"
+      ]
+     }
+    ],
+    "cap_y": 1390
+   },
+   {
+    "v": "f",
+    "say": "आपकी सर्दी की रूटीन क्या है? कमेंट कीजिए, सी लिखिए!",
+    "txt": "Aapki *sardi ki routine kya hai? Comment karo, *SEA likho!",
+    "shots": [
+     {
+      "clip": [
+       "IN_woman_present"
+      ]
+     },
+     {
+      "clip": [
+       "IN_couple_walk_street",
+       "IN_couple_walk_hands",
+       "IN_woman_walk_lake",
+       "IN_elders_bench_sunset"
+      ]
+     }
+    ],
+    "big": [
+     "COMMENT KARO",
+     "*SEA"
+    ],
+    "big_y": 1000,
+    "big_size": 100,
+    "cap_y": 1390,
+    "dm": "DM NOW  •  SEA",
+    "small": "Yeh ek wellness product hai. Results alag-alag ho sakte hain."
+   }
+  ],
+  "style": "viral",
+  "rate": "+8%",
+  "music": [
+   148,
+   614,
+   871
+  ],
+  "end_card": "end_beautilook",
+  "end_say": "फील गुड, लुक गुड, लिव बेटर!",
+  "end_cap": "Feel Good, Look Good, Live Better!",
+  "end_pad": 1.0
+ },
+ {
+  "name": "u07b_seabuck_skeptic",
+  "scenes": [
+   {
+    "v": "m",
+    "say": "इम्यूनिटी वाली सारी चीज़ें एक जैसी हैं, बस नाम अलग!",
+    "txt": "Immunity wali saari cheezein *ek jaisi hain, bas *naam alag!",
+    "shots": [
+     {
+      "clip": [
+       "IN_man_no"
+      ]
+     },
+     {
+      "clip": [
+       "IN_man_point_up"
+      ]
+     }
+    ],
+    "big": [
+     "IMMUNITY",
+     "*SAB EK JAISA?"
+    ],
+    "big_y": 1000,
+    "big_size": 100,
+    "cap_y": 1400
+   },
+   {
+    "v": "f",
+    "say": "पहले एक सच: कोई ड्रिंक बीमारी नहीं रोकता। ये बस रोज़ की रूटीन को सपोर्ट करता है।",
+    "txt": "Pehle ek *sach: koi drink *bimari nahi rokta. Ye bas *routine ko support karta hai.",
+    "shots": [
+     {
+      "clip": [
+       "IN_woman_present"
+      ]
+     },
+     {
+      "clip": [
+       "IN_woman_talk"
+      ]
+     }
+    ]
+   },
+   {
+    "v": "m",
+    "say": "तो इसमें ख़ास क्या है?",
+    "txt": "To isme *khaas kya hai?",
+    "shots": [
+     {
+      "clip": [
+       "IN_man_think"
+      ]
+     }
+    ]
+   },
+   {
+    "v": "f",
+    "say": "हिमालयन सी बकथॉर्न, हल्दी, अश्वगंधा, गिलोय, शतावरी, और चीनी अलग से नहीं।",
+    "txt": "*Himalayan sea buckthorn, haldi, ashwagandha, giloy, shatavari, *no added sugar.",
+    "shots": [
+     {
+      "photo": "products_ds/sea_buckthorn/06.jpg"
+     },
+     {
+      "photo": "products_ds/sea_buckthorn/05.jpg"
+     }
+    ],
+    "cap_y": 1390
+   },
+   {
+    "v": "f",
+    "say": "तीस मिलीलीटर ड्रिंक और तीस मिलीलीटर गुनगुना पानी, सुबह या शाम।",
+    "txt": "*30 ml drink aur *30 ml gunguna paani, *subah ya shaam.",
+    "shots": [
+     {
+      "photo": "products_ds/sea_buckthorn/02.jpg"
+     },
+     {
+      "photo": "products_ds/sea_buckthorn/07.jpg"
+     }
+    ],
+    "cap_y": 1390
+   },
+   {
+    "v": "m",
+    "say": "ठीक है, समझ आया। आप क्या लेते हैं? कमेंट कीजिए, सी लिखिए!",
+    "txt": "Theek hai, samajh aaya. Aap *kya lete ho? Comment karo, *SEA likho!",
+    "shots": [
+     {
+      "clip": [
+       "IN_man_excited"
+      ]
+     },
+     {
+      "clip": [
+       "IN_man_namaste"
+      ]
+     }
+    ],
+    "big": [
+     "COMMENT KARO",
+     "*SEA"
+    ],
+    "big_y": 1000,
+    "big_size": 100,
+    "cap_y": 1390,
+    "dm": "DM NOW  •  SEA",
+    "small": "Yeh ek wellness product hai. Results alag-alag ho sakte hain."
+   }
+  ],
+  "style": "viral",
+  "rate": "+8%",
+  "music": [
+   148,
+   614,
+   871
+  ],
+  "end_card": "end_beautilook",
+  "end_say": "फील गुड, लुक गुड, लिव बेटर!",
+  "end_cap": "Feel Good, Look Good, Live Better!",
+  "end_pad": 1.0
  }
 ]

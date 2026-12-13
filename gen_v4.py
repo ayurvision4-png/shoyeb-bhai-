@@ -98,7 +98,7 @@ add("u05b_protein_skeptic", "m", [
  us("f", "ज़रूरी नहीं। प्रोटीन हर किसी के रोज़ के खाने का हिस्सा है।", "*Zaroori nahi. Protein *har kisi ke roz ke khane ka *hissa hai.", ["FX_PRES", "FX_TALK"]),
  us("m", "पर हम दाल-पनीर तो खाते हैं ना!", "Par hum *dal-paneer to khaate hain na!", ["FX_POINT"]),
  up("f", "वो अच्छे हैं, पर रोज़ पूरा करना आसान नहीं। पाउडर मदद के लिए है, खाने की जगह नहीं।", "Wo *achhe hain, par *roz poora karna aasan nahi. Powder *madad ke liye, *khane ki jagah nahi.", [ph(PR, 6), "MEAL_IN"]),
- up("f", "टीमएक्स प्रोटीन पाउडर: चॉकलेट, पैंतीस प्रतिशत प्रोटीन, शुगर-फ़्री।", "Teamex Protein: *chocolate, *35% protein, *sugar-free.", [ph(PR, 5), ph(PR, 1)]),
+ up("f", "टीमएक्स प्रोटीन पाउडर: चॉकलेट, पैंतीस प्रतिशत प्रोटीन, शुगर-फ़्री।", "Teamex Protein: *chocolate, *35% protein, *sugar-free.", [ph(PR, 5), ph(PR, 4)]),
  uc("m", "ठीक है, समझ आया। आप क्या सोचते हैं? कमेंट कीजिए, प्रोटीन लिखिए!", "Theek hai, samajh aaya. Aap *kya sochte ho? Comment karo, *PROTEIN likho!", ["FX_EXC", "FX_NAM"], "PROTEIN")])
 
 # ---------------- Day 6: Spirulina ----------------

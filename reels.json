@@ -13967,5 +13967,1320 @@
   "end_say": "फील गुड, लुक गुड, लिव बेटर!",
   "end_cap": "Feel Good, Look Good, Live Better!",
   "end_pad": 1.0
+ },
+ {
+  "name": "u08a_d3_confess",
+  "scenes": [
+   {
+    "v": "f",
+    "say": "मैं सुबह नौ से रात नौ तक अंदर रहती थी, और धूप? कभी गिनी ही नहीं!",
+    "txt": "Main *subah 9 se raat 9 tak *andar rehti thi, aur *dhoop? Kabhi *ginti hi nahi!",
+    "shots": [
+     {
+      "clip": [
+       "IN_woman_shrug"
+      ]
+     },
+     {
+      "clip": [
+       "IN_office_woman",
+       "IN_office_man_think",
+       "IN_teen_laptop"
+      ]
+     }
+    ],
+    "big": [
+     "SUBAH SE RAAT",
+     "*DHOOP KAHAN?"
+    ],
+    "big_y": 1000,
+    "big_size": 100,
+    "cap_y": 1400
+   },
+   {
+    "v": "f",
+    "say": "ऑफ़िस, घर, गाड़ी, फिर घर। धूप के लिए समय ही नहीं बचता।",
+    "txt": "Office, ghar, gaadi, phir ghar. *Dhoop ke liye *time hi nahi bachta.",
+    "shots": [
+     {
+      "clip": [
+       "IN_office_woman",
+       "IN_office_man_think",
+       "IN_teen_laptop"
+      ]
+     },
+     {
+      "clip": [
+       "IN_elder_phone",
+       "IN_teen_laptop"
+      ]
+     }
+    ]
+   },
+   {
+    "v": "f",
+    "say": "और जब बाहर निकलो भी, तो शाम हो चुकी होती है।",
+    "txt": "Aur jab *bahar niklo bhi, to *shaam ho chuki hoti hai.",
+    "shots": [
+     {
+      "clip": [
+       "IN_street_samosa",
+       "IN_street_vadapav",
+       "IN_street_fry"
+      ]
+     },
+     {
+      "clip": [
+       "IN_diya_kitchen"
+      ]
+     }
+    ]
+   },
+   {
+    "v": "f",
+    "say": "टीमएक्स डी थ्री डेली ओरल स्प्रे: सनशाइन विटामिन, एक स्प्रे में।",
+    "txt": "Teamex *D3 Daily Oral Spray: *sunshine vitamin, ek *spray mein.",
+    "shots": [
+     {
+      "photo": "products_ds/d3_spray/06.jpg"
+     },
+     {
+      "photo": "products_ds/d3_spray/02.jpg"
+     }
+    ],
+    "cap_y": 1390
+   },
+   {
+    "v": "f",
+    "say": "बोतल हिलाइए, सीधे मुँह में स्प्रे कीजिए। चौबीस घंटे में चार स्प्रे से ज़्यादा नहीं।",
+    "txt": "Bottle *hilaiye, seedha *muh mein spray. *24 ghante mein *4 spray se zyada nahi.",
+    "shots": [
+     {
+      "photo": "products_ds/d3_spray/03.jpg"
+     },
+     {
+      "photo": "products_ds/d3_spray/02.jpg"
+     }
+    ],
+    "cap_y": 1390
+   },
+   {
+    "v": "f",
+    "say": "आप दिन में कितनी धूप लेते हैं? कमेंट कीजिए, डी थ्री लिखिए!",
+    "txt": "Aap din mein *kitni dhoop lete ho? Comment karo, *D3 likho!",
+    "shots": [
+     {
+      "clip": [
+       "IN_woman_present"
+      ]
+     },
+     {
+      "clip": [
+       "IN_couple_walk_street",
+       "IN_couple_walk_hands",
+       "IN_woman_walk_lake",
+       "IN_elders_bench_sunset"
+      ]
+     }
+    ],
+    "big": [
+     "COMMENT KARO",
+     "*D3"
+    ],
+    "big_y": 1000,
+    "big_size": 100,
+    "cap_y": 1390,
+    "dm": "DM NOW  •  D3",
+    "small": "Yeh ek wellness product hai. Results alag-alag ho sakte hain."
+   }
+  ],
+  "style": "viral",
+  "rate": "+8%",
+  "music": [
+   148,
+   614,
+   871
+  ],
+  "end_card": "bone_d3",
+  "end_say": "फील गुड, लुक गुड, लिव बेटर!",
+  "end_cap": "Feel Good, Look Good, Live Better!",
+  "end_pad": 1.0
+ },
+ {
+  "name": "u08b_d3_skeptic",
+  "scenes": [
+   {
+    "v": "m",
+    "say": "स्प्रे वाला विटामिन? गोली ही ठीक है, ये क्या नया फ़ैशन है!",
+    "txt": "Spray wala *vitamin? *Goli hi theek hai, ye kya *naya fashion!",
+    "shots": [
+     {
+      "clip": [
+       "IN_man_no"
+      ]
+     },
+     {
+      "clip": [
+       "IN_man_point_up"
+      ]
+     }
+    ],
+    "big": [
+     "SPRAY WALA",
+     "*VITAMIN?"
+    ],
+    "big_y": 1000,
+    "big_size": 100,
+    "cap_y": 1400
+   },
+   {
+    "v": "f",
+    "say": "गोली निगलना हर किसी को पसंद नहीं। स्प्रे में बस मुँह में स्प्रे कीजिए।",
+    "txt": "*Goli nigalna har kisi ko pasand nahi. Spray mein bas *muh mein spray.",
+    "shots": [
+     {
+      "clip": [
+       "IN_woman_present"
+      ]
+     },
+     {
+      "clip": [
+       "IN_woman_talk"
+      ]
+     }
+    ]
+   },
+   {
+    "v": "m",
+    "say": "और स्वाद कैसा है?",
+    "txt": "Aur *swaad kaisa hai?",
+    "shots": [
+     {
+      "clip": [
+       "IN_man_think"
+      ]
+     }
+    ]
+   },
+   {
+    "v": "f",
+    "say": "ब्लूबेरी फ़्लेवर है। बोतल हिलाइए और सीधे मुँह में स्प्रे कीजिए।",
+    "txt": "*Blueberry flavour hai. Bottle *hilaiye aur seedha *muh mein spray.",
+    "shots": [
+     {
+      "photo": "products_ds/d3_spray/06.jpg"
+     },
+     {
+      "photo": "products_ds/d3_spray/03.jpg"
+     }
+    ],
+    "cap_y": 1390
+   },
+   {
+    "v": "f",
+    "say": "चौबीस घंटे में चार स्प्रे से ज़्यादा नहीं। ये सप्लीमेंट है, धूप की जगह नहीं।",
+    "txt": "*24 ghante mein *4 spray se zyada nahi. Ye *supplement hai, *dhoop ki jagah nahi.",
+    "shots": [
+     {
+      "photo": "products_ds/d3_spray/03.jpg"
+     },
+     {
+      "clip": [
+       "IN_couple_walk_street",
+       "IN_couple_walk_hands",
+       "IN_woman_walk_lake",
+       "IN_elders_bench_sunset"
+      ]
+     }
+    ],
+    "cap_y": 1390
+   },
+   {
+    "v": "m",
+    "say": "ठीक है, मैं भी देखता हूँ। आप क्या लेते हैं? कमेंट कीजिए, डी थ्री लिखिए!",
+    "txt": "Theek hai, main bhi dekhta hoon. Aap *kya lete ho? Comment karo, *D3 likho!",
+    "shots": [
+     {
+      "clip": [
+       "IN_man_excited"
+      ]
+     },
+     {
+      "clip": [
+       "IN_man_namaste"
+      ]
+     }
+    ],
+    "big": [
+     "COMMENT KARO",
+     "*D3"
+    ],
+    "big_y": 1000,
+    "big_size": 100,
+    "cap_y": 1390,
+    "dm": "DM NOW  •  D3",
+    "small": "Yeh ek wellness product hai. Results alag-alag ho sakte hain."
+   }
+  ],
+  "style": "viral",
+  "rate": "+8%",
+  "music": [
+   148,
+   614,
+   871
+  ],
+  "end_card": "bone_d3",
+  "end_say": "फील गुड, लुक गुड, लिव बेटर!",
+  "end_cap": "Feel Good, Look Good, Live Better!",
+  "end_pad": 1.0
+ },
+ {
+  "name": "u09a_b12_confess",
+  "scenes": [
+   {
+    "v": "m",
+    "say": "गोलियाँ निगलना मुझे कभी पसंद नहीं आया, और इसीलिए सप्लीमेंट हमेशा छूट जाते थे!",
+    "txt": "*Goliyan nigalna mujhe kabhi pasand nahi aaya, isliye *supplement *chhoot jaate the!",
+    "shots": [
+     {
+      "clip": [
+       "IN_man_no"
+      ]
+     },
+     {
+      "clip": [
+       "IN_man_think"
+      ]
+     }
+    ],
+    "big": [
+     "GOLI NIGALNA",
+     "*NAPASAND?"
+    ],
+    "big_y": 1000,
+    "big_size": 100,
+    "cap_y": 1400
+   },
+   {
+    "v": "m",
+    "say": "डिब्बा खुला रह जाता, गोली पानी के बिना अटकती, और रूटीन ही छूट जाता।",
+    "txt": "Dabba khula reh jaata, *goli paani ke bina atakti, aur *routine hi chhoot jaata.",
+    "shots": [
+     {
+      "clip": [
+       "IN_office_woman",
+       "IN_office_man_think",
+       "IN_teen_laptop"
+      ]
+     },
+     {
+      "clip": [
+       "IN_elder_phone",
+       "IN_teen_laptop"
+      ]
+     }
+    ]
+   },
+   {
+    "v": "m",
+    "say": "भागदौड़ वाले दिन में रूटीन वही टिकता है जो आसान हो।",
+    "txt": "*Bhaagdaud wale din mein *routine wahi tikta hai jo *aasan ho.",
+    "shots": [
+     {
+      "clip": [
+       "IN_street_samosa",
+       "IN_street_vadapav",
+       "IN_street_fry"
+      ]
+     },
+     {
+      "clip": [
+       "IN_office_woman",
+       "IN_office_man_think",
+       "IN_teen_laptop"
+      ]
+     }
+    ]
+   },
+   {
+    "v": "m",
+    "say": "टीमएक्स बी ट्वेल्व डेली ओरल स्प्रे: गोली नहीं, बस स्प्रे।",
+    "txt": "Teamex *B12 Daily Oral Spray: *goli nahi, bas *spray.",
+    "shots": [
+     {
+      "photo": "products_ds/b12_spray/06.jpg"
+     },
+     {
+      "photo": "products_ds/b12_spray/02.jpg"
+     }
+    ],
+    "cap_y": 1390
+   },
+   {
+    "v": "m",
+    "say": "बोतल हिलाइए, सीधे मुँह में स्प्रे कीजिए। चौबीस घंटे में चार स्प्रे से ज़्यादा नहीं।",
+    "txt": "Bottle *hilaiye, seedha *muh mein spray. *24 ghante mein *4 spray se zyada nahi.",
+    "shots": [
+     {
+      "photo": "products_ds/b12_spray/03.jpg"
+     },
+     {
+      "photo": "products_ds/b12_spray/07.jpg"
+     }
+    ],
+    "cap_y": 1390
+   },
+   {
+    "v": "m",
+    "say": "आप सप्लीमेंट कैसे लेते हैं, गोली या स्प्रे? कमेंट कीजिए, बी ट्वेल्व लिखिए!",
+    "txt": "Aap supplement kaise lete ho, *goli ya *spray? Comment karo, *B12 likho!",
+    "shots": [
+     {
+      "clip": [
+       "IN_man_excited"
+      ]
+     },
+     {
+      "clip": [
+       "IN_man_namaste"
+      ]
+     }
+    ],
+    "big": [
+     "COMMENT KARO",
+     "*B12"
+    ],
+    "big_y": 1000,
+    "big_size": 100,
+    "cap_y": 1390,
+    "dm": "DM NOW  •  B12",
+    "small": "Yeh ek wellness product hai. Results alag-alag ho sakte hain."
+   }
+  ],
+  "style": "viral",
+  "rate": "+8%",
+  "music": [
+   148,
+   614,
+   871
+  ],
+  "end_card": "nut_b12",
+  "end_say": "फील गुड, लुक गुड, लिव बेटर।",
+  "end_cap": "Feel Good, Look Good, Live Better!",
+  "end_pad": 1.0
+ },
+ {
+  "name": "u09b_b12_skeptic",
+  "scenes": [
+   {
+    "v": "f",
+    "say": "स्प्रे से विटामिन? ये तो सिर्फ़ मार्केटिंग का नया तरीका है!",
+    "txt": "Spray se *vitamin? Ye to *sirf marketing ka *naya tareeka hai!",
+    "shots": [
+     {
+      "clip": [
+       "IN_woman_shrug"
+      ]
+     },
+     {
+      "clip": [
+       "IN_woman_talk"
+      ]
+     }
+    ],
+    "big": [
+     "SPRAY SE",
+     "*VITAMIN?"
+    ],
+    "big_y": 1000,
+    "big_size": 100,
+    "cap_y": 1400
+   },
+   {
+    "v": "m",
+    "say": "तरीका नया है, पर बात सीधी है। कुछ लोगों को गोली निगलना पसंद नहीं।",
+    "txt": "*Tareeka naya hai, par baat *seedhi. Kuch logon ko *goli nigalna pasand nahi.",
+    "shots": [
+     {
+      "clip": [
+       "IN_man_point_up"
+      ]
+     },
+     {
+      "clip": [
+       "IN_man_ears"
+      ]
+     }
+    ]
+   },
+   {
+    "v": "f",
+    "say": "और इस्तेमाल कैसे करना है?",
+    "txt": "Aur *istemaal kaise karna hai?",
+    "shots": [
+     {
+      "clip": [
+       "IN_woman_present"
+      ]
+     }
+    ]
+   },
+   {
+    "v": "m",
+    "say": "बोतल हिलाइए, मुँह में स्प्रे कीजिए। स्ट्रॉबेरी फ़्लेवर है, चौबीस घंटे में चार स्प्रे तक।",
+    "txt": "Bottle *hilaiye, *muh mein spray. *Strawberry flavour, *24 ghante mein *4 spray tak.",
+    "shots": [
+     {
+      "photo": "products_ds/b12_spray/03.jpg"
+     },
+     {
+      "photo": "products_ds/b12_spray/06.jpg"
+     }
+    ],
+    "cap_y": 1390
+   },
+   {
+    "v": "m",
+    "say": "ये सप्लीमेंट है, दवा नहीं। संतुलित खाना ज़रूरी है, और असर सबका अलग होता है।",
+    "txt": "Ye *supplement hai, *dawai nahi. *Balanced khana zaroori hai, *asar sabka alag.",
+    "shots": [
+     {
+      "photo": "products_ds/b12_spray/07.jpg"
+     },
+     {
+      "clip": [
+       "IN_family_table",
+       "IN_thali_close",
+       "IN_man_table",
+       "IN_boy_eat",
+       "IN_curry_dish"
+      ]
+     }
+    ],
+    "cap_y": 1390
+   },
+   {
+    "v": "f",
+    "say": "ठीक है, समझ आया। आप क्या सोचते हैं? कमेंट कीजिए, बी ट्वेल्व लिखिए!",
+    "txt": "Theek hai, samajh aaya. Aap *kya sochte ho? Comment karo, *B12 likho!",
+    "shots": [
+     {
+      "clip": [
+       "IN_woman_talk"
+      ]
+     },
+     {
+      "clip": [
+       "IN_woman_thumbs"
+      ]
+     }
+    ],
+    "big": [
+     "COMMENT KARO",
+     "*B12"
+    ],
+    "big_y": 1000,
+    "big_size": 100,
+    "cap_y": 1390,
+    "dm": "DM NOW  •  B12",
+    "small": "Yeh ek wellness product hai. Results alag-alag ho sakte hain."
+   }
+  ],
+  "style": "viral",
+  "rate": "+8%",
+  "music": [
+   148,
+   614,
+   871
+  ],
+  "end_card": "nut_b12",
+  "end_say": "फील गुड, लुक गुड, लिव बेटर।",
+  "end_cap": "Feel Good, Look Good, Live Better!",
+  "end_pad": 1.0
+ },
+ {
+  "name": "u10a_calcium_confess",
+  "scenes": [
+   {
+    "v": "f",
+    "say": "मैं सोचती थी, कैल्शियम तो बस बड़ों की बात है। मुझे क्या ज़रूरत!",
+    "txt": "Main sochti thi, *calcium to *bas badon ki baat hai. Mujhe kya *zaroorat!",
+    "shots": [
+     {
+      "clip": [
+       "IN_woman_shrug"
+      ]
+     },
+     {
+      "clip": [
+       "IN_elder_face",
+       "IN_elder_woman_swing",
+       "IN_elders_bench_sunset"
+      ]
+     }
+    ],
+    "big": [
+     "CALCIUM",
+     "*BAS BADON KA?"
+    ],
+    "big_y": 1000,
+    "big_size": 100,
+    "cap_y": 1400
+   },
+   {
+    "v": "f",
+    "say": "लेबल के हिसाब से कैल्शियम मज़बूत हड्डियों और दाँतों के लिए ज़रूरी है।",
+    "txt": "*Label ke hisaab se *calcium *mazboot haddiyon aur daanton ke liye *zaroori hai.",
+    "shots": [
+     {
+      "clip": [
+       "IN_woman_present"
+      ]
+     },
+     {
+      "clip": [
+       "IN_family_table",
+       "IN_thali_close",
+       "IN_man_table",
+       "IN_boy_eat",
+       "IN_curry_dish"
+      ]
+     }
+    ]
+   },
+   {
+    "v": "f",
+    "say": "और भागदौड़ में दूध-दही भी कई बार छूट जाते हैं।",
+    "txt": "Aur *bhaagdaud mein *doodh-dahi bhi kai baar chhoot jaate hain.",
+    "shots": [
+     {
+      "clip": [
+       "IN_office_woman",
+       "IN_office_man_think",
+       "IN_teen_laptop"
+      ]
+     },
+     {
+      "clip": [
+       "IN_kitchen_woman",
+       "IN_kitchen_woman2",
+       "IN_kitchen_stove"
+      ]
+     }
+    ]
+   },
+   {
+    "v": "f",
+    "say": "टीमएक्स कैल्शियम च्यूएबल: कैल्शियम सिट्रेट, विटामिन डी थ्री, मैग्नीशियम और ज़िंक।",
+    "txt": "Teamex *Calcium Chewable: *calcium citrate, *vitamin D3, *magnesium aur *zinc.",
+    "shots": [
+     {
+      "photo": "products_ds/calcium_chewable/05.jpg"
+     },
+     {
+      "photo": "products_ds/calcium_chewable/06.jpg"
+     }
+    ],
+    "cap_y": 1390
+   },
+   {
+    "v": "f",
+    "say": "पानी की ज़रूरत नहीं, बस चबाइए। लेबल के हिसाब से दिन में दो टैबलेट, मैंगो-वनिला स्वाद में।",
+    "txt": "*Paani ki zaroorat nahi, bas *chabaiye. *Label ke hisaab se *din mein 2 tablet, *mango-vanilla swaad.",
+    "shots": [
+     {
+      "photo": "products_ds/calcium_chewable/03.jpg"
+     },
+     {
+      "photo": "products_ds/calcium_chewable/02.jpg"
+     }
+    ],
+    "cap_y": 1390
+   },
+   {
+    "v": "f",
+    "say": "आपके घर में रोज़ दूध कौन पीता है? कमेंट कीजिए, कैल्शियम लिखिए!",
+    "txt": "Aapke ghar mein *roz doodh kaun peeta hai? Comment karo, *CALCIUM likho!",
+    "shots": [
+     {
+      "clip": [
+       "IN_woman_present"
+      ]
+     },
+     {
+      "clip": [
+       "IN_woman_talk"
+      ]
+     }
+    ],
+    "big": [
+     "COMMENT KARO",
+     "*CALCIUM"
+    ],
+    "big_y": 1000,
+    "big_size": 100,
+    "cap_y": 1390,
+    "dm": "DM NOW  •  CALCIUM",
+    "small": "Yeh ek wellness product hai. Results alag-alag ho sakte hain."
+   }
+  ],
+  "style": "viral",
+  "rate": "+8%",
+  "music": [
+   148,
+   614,
+   871
+  ],
+  "end_card": "bone_calcium",
+  "end_say": "फील गुड, लुक गुड, लिव बेटर !",
+  "end_cap": "Feel Good, Look Good, Live Better!",
+  "end_pad": 1.0
+ },
+ {
+  "name": "u10b_calcium_skeptic",
+  "scenes": [
+   {
+    "v": "m",
+    "say": "क्या कैल्शियम की एक गोली से हड्डियाँ मज़बूत हो जाती हैं?",
+    "txt": "Kya *calcium ki ek goli se *haddiyan mazboot ho jaati hain?",
+    "shots": [
+     {
+      "clip": [
+       "IN_man_stare"
+      ]
+     },
+     {
+      "clip": [
+       "IN_man_point_up"
+      ]
+     }
+    ],
+    "big": [
+     "EK GOLI",
+     "*MAZBOOT HADDI?"
+    ],
+    "big_y": 1000,
+    "big_size": 100,
+    "cap_y": 1400
+   },
+   {
+    "v": "f",
+    "say": "एक गोली से जादू नहीं होता। हड्डियों के लिए खाना, धूप और कसरत, तीनों मायने रखते हैं।",
+    "txt": "*Ek goli se jaadu nahi. Haddiyon ke liye *khana, *dhoop aur *kasrat, teeno *maayne rakhte hain.",
+    "shots": [
+     {
+      "clip": [
+       "IN_woman_present"
+      ]
+     },
+     {
+      "clip": [
+       "IN_woman_talk"
+      ]
+     }
+    ]
+   },
+   {
+    "v": "m",
+    "say": "तो फिर टैबलेट का काम क्या है?",
+    "txt": "To phir *tablet ka *kaam kya hai?",
+    "shots": [
+     {
+      "clip": [
+       "IN_man_think"
+      ]
+     }
+    ]
+   },
+   {
+    "v": "f",
+    "say": "रोज़ की ज़रूरत में सपोर्ट। इसमें कैल्शियम सिट्रेट, विटामिन डी थ्री, मैग्नीशियम और ज़िंक है।",
+    "txt": "Roz ki *zaroorat mein *support. Isme *calcium citrate, *vitamin D3, *magnesium, *zinc.",
+    "shots": [
+     {
+      "photo": "products_ds/calcium_chewable/05.jpg"
+     },
+     {
+      "photo": "products_ds/calcium_chewable/06.jpg"
+     }
+    ],
+    "cap_y": 1390
+   },
+   {
+    "v": "f",
+    "say": "चबाने वाली टैबलेट है, पानी नहीं चाहिए। लेबल के हिसाब से दिन में दो।",
+    "txt": "*Chabane wali tablet hai, *paani nahi chahiye. *Label ke hisaab se din mein *2.",
+    "shots": [
+     {
+      "photo": "products_ds/calcium_chewable/03.jpg"
+     },
+     {
+      "photo": "products_ds/calcium_chewable/02.jpg"
+     }
+    ],
+    "cap_y": 1390
+   },
+   {
+    "v": "m",
+    "say": "ठीक है, खाना भी, धूप भी, और ज़रूरत हो तो सप्लीमेंट। कमेंट कीजिए, कैल्शियम लिखिए!",
+    "txt": "Theek hai, *khana bhi, *dhoop bhi, aur zaroorat ho to *supplement. Comment karo, *CALCIUM likho!",
+    "shots": [
+     {
+      "clip": [
+       "IN_man_excited"
+      ]
+     },
+     {
+      "clip": [
+       "IN_man_namaste"
+      ]
+     }
+    ],
+    "big": [
+     "COMMENT KARO",
+     "*CALCIUM"
+    ],
+    "big_y": 1000,
+    "big_size": 100,
+    "cap_y": 1390,
+    "dm": "DM NOW  •  CALCIUM",
+    "small": "Yeh ek wellness product hai. Results alag-alag ho sakte hain."
+   }
+  ],
+  "style": "viral",
+  "rate": "+8%",
+  "music": [
+   148,
+   614,
+   871
+  ],
+  "end_card": "bone_calcium",
+  "end_say": "फील गुड, लुक गुड, लिव बेटर !",
+  "end_cap": "Feel Good, Look Good, Live Better!",
+  "end_pad": 1.0
+ },
+ {
+  "name": "u11a_shilajit_confess",
+  "scenes": [
+   {
+    "v": "m",
+    "say": "मैंने सोचा था, शिलाजीत तो कड़वा, चिपचिपा, और पीना मुश्किल!",
+    "txt": "Maine socha tha, *shilajit to *kadwa, chipchipa, *peena mushkil!",
+    "shots": [
+     {
+      "clip": [
+       "IN_man_shock"
+      ]
+     },
+     {
+      "clip": [
+       "IN_man_think"
+      ]
+     }
+    ],
+    "big": [
+     "SHILAJIT =",
+     "*KADWA?"
+    ],
+    "big_y": 1000,
+    "big_size": 100,
+    "cap_y": 1400
+   },
+   {
+    "v": "m",
+    "say": "इसीलिए मैंने कभी शुरू ही नहीं किया। पुरानी सोच थी।",
+    "txt": "Isliye maine kabhi *shuru hi nahi kiya. *Purani soch thi.",
+    "shots": [
+     {
+      "clip": [
+       "IN_office_woman",
+       "IN_office_man_think",
+       "IN_teen_laptop"
+      ]
+     },
+     {
+      "clip": [
+       "IN_elder_phone",
+       "IN_teen_laptop"
+      ]
+     }
+    ]
+   },
+   {
+    "v": "m",
+    "say": "फिर पता चला कि अब ये गमी के रूप में भी आता है।",
+    "txt": "Phir pata chala ki ab ye *gummy ke roop mein bhi aata hai.",
+    "shots": [
+     {
+      "clip": [
+       "IN_man_excited"
+      ]
+     },
+     {
+      "clip": [
+       "people-running-on-treadmills",
+       "woman-doing-warm-up-exercises",
+       "bodybuilder"
+      ]
+     }
+    ]
+   },
+   {
+    "v": "m",
+    "say": "टीमएक्स शिलाजीत गमी: शिलाजीत, काली मूसली, अश्वगंधा और इमली।",
+    "txt": "Teamex *Shilajit Gummy: *shilajit, *kali musli, *ashwagandha aur *imli.",
+    "shots": [
+     {
+      "photo": "products_ds/shilajit_gummy/05.jpg"
+     },
+     {
+      "photo": "products_ds/shilajit_gummy/06.jpg"
+     }
+    ],
+    "cap_y": 1390
+   },
+   {
+    "v": "m",
+    "say": "लेबल के हिसाब से, खाने के बाद एक गमी, दिन में दो बार। बताई मात्रा से ज़्यादा नहीं।",
+    "txt": "*Label ke hisaab se, *khane ke baad *1 gummy, *din mein 2 baar. *Zyada nahi.",
+    "shots": [
+     {
+      "photo": "products_ds/shilajit_gummy/03.jpg"
+     },
+     {
+      "photo": "products_ds/shilajit_gummy/01.jpg"
+     }
+    ],
+    "cap_y": 1390
+   },
+   {
+    "v": "m",
+    "say": "आपने शिलाजीत कभी आज़माया है? कमेंट कीजिए, शिलाजीत लिखिए!",
+    "txt": "Aapne *shilajit kabhi *aazmaya hai? Comment karo, *SHILAJIT likho!",
+    "shots": [
+     {
+      "clip": [
+       "IN_man_excited"
+      ]
+     },
+     {
+      "clip": [
+       "IN_man_namaste"
+      ]
+     }
+    ],
+    "big": [
+     "COMMENT KARO",
+     "*SHILAJIT"
+    ],
+    "big_y": 1000,
+    "big_size": 100,
+    "cap_y": 1390,
+    "dm": "DM NOW  •  SHILAJIT",
+    "small": "Yeh ek wellness product hai. Results alag-alag ho sakte hain."
+   }
+  ],
+  "style": "viral",
+  "rate": "+8%",
+  "music": [
+   148,
+   614,
+   871
+  ],
+  "end_card": "weak_shilajit",
+  "end_say": "फील गुड, लुक गुड, लिव बेटर...",
+  "end_cap": "Feel Good, Look Good, Live Better!",
+  "end_pad": 1.0
+ },
+ {
+  "name": "u11b_shilajit_skeptic",
+  "scenes": [
+   {
+    "v": "f",
+    "say": "शिलाजीत तो बस पुराने ज़माने की चीज़ है, है ना?",
+    "txt": "*Shilajit to bas *purane zamane ki cheez hai, hai na?",
+    "shots": [
+     {
+      "clip": [
+       "IN_woman_shrug"
+      ]
+     },
+     {
+      "clip": [
+       "IN_woman_talk"
+      ]
+     }
+    ],
+    "big": [
+     "SHILAJIT",
+     "*PURANA ZAMANA?"
+    ],
+    "big_y": 1000,
+    "big_size": 100,
+    "cap_y": 1400
+   },
+   {
+    "v": "m",
+    "say": "पुराना ज़रूर है, पर अब नए रूप में, गमी में। स्वाद इमली का।",
+    "txt": "*Purana zaroor hai, par ab *naye roop mein, *gummy mein. Swaad *imli ka.",
+    "shots": [
+     {
+      "clip": [
+       "IN_man_point_up"
+      ]
+     },
+     {
+      "clip": [
+       "IN_man_ears"
+      ]
+     }
+    ]
+   },
+   {
+    "v": "f",
+    "say": "और इसमें है क्या?",
+    "txt": "Aur isme *hai kya?",
+    "shots": [
+     {
+      "clip": [
+       "IN_woman_present"
+      ]
+     }
+    ]
+   },
+   {
+    "v": "m",
+    "say": "शिलाजीत, काली मूसली, अश्वगंधा और इमली। दूध, नट्स, मूँगफली, सोया अलग से नहीं डाले गए।",
+    "txt": "*Shilajit, *kali musli, *ashwagandha, *imli. *Doodh, nuts, moongfali, soya *alag se nahi.",
+    "shots": [
+     {
+      "photo": "products_ds/shilajit_gummy/05.jpg"
+     },
+     {
+      "photo": "products_ds/shilajit_gummy/01.jpg"
+     }
+    ],
+    "cap_y": 1390
+   },
+   {
+    "v": "m",
+    "say": "खाने के बाद एक गमी, दिन में दो बार। ये सप्लीमेंट है, दवा नहीं।",
+    "txt": "*Khane ke baad *1 gummy, *din mein 2 baar. Ye *supplement hai, *dawai nahi.",
+    "shots": [
+     {
+      "photo": "products_ds/shilajit_gummy/03.jpg"
+     },
+     {
+      "photo": "products_ds/shilajit_gummy/06.jpg"
+     }
+    ],
+    "cap_y": 1390
+   },
+   {
+    "v": "f",
+    "say": "ठीक है, समझ आया। आप क्या सोचते हैं? कमेंट कीजिए, शिलाजीत लिखिए!",
+    "txt": "Theek hai, samajh aaya. Aap *kya sochte ho? Comment karo, *SHILAJIT likho!",
+    "shots": [
+     {
+      "clip": [
+       "IN_woman_talk"
+      ]
+     },
+     {
+      "clip": [
+       "IN_woman_thumbs"
+      ]
+     }
+    ],
+    "big": [
+     "COMMENT KARO",
+     "*SHILAJIT"
+    ],
+    "big_y": 1000,
+    "big_size": 100,
+    "cap_y": 1390,
+    "dm": "DM NOW  •  SHILAJIT",
+    "small": "Yeh ek wellness product hai. Results alag-alag ho sakte hain."
+   }
+  ],
+  "style": "viral",
+  "rate": "+8%",
+  "music": [
+   148,
+   614,
+   871
+  ],
+  "end_card": "weak_shilajit",
+  "end_say": "फील गुड, लुक गुड, लिव बेटर...",
+  "end_cap": "Feel Good, Look Good, Live Better!",
+  "end_pad": 1.0
+ },
+ {
+  "name": "u12a_aloe_confess",
+  "scenes": [
+   {
+    "v": "f",
+    "say": "मेरे घर में एलोवेरा का पौधा था, और मैं बस उसे देखती रहती थी!",
+    "txt": "Mere ghar mein *aloe vera ka paudha tha, aur main *bas dekhti rehti thi!",
+    "shots": [
+     {
+      "clip": [
+       "IN_woman_shrug"
+      ]
+     },
+     {
+      "clip": [
+       "IN_kitchen_woman",
+       "IN_kitchen_woman2",
+       "IN_kitchen_stove"
+      ]
+     }
+    ],
+    "big": [
+     "ALOE VERA KA",
+     "*PAUDHA?"
+    ],
+    "big_y": 1000,
+    "big_size": 100,
+    "cap_y": 1400
+   },
+   {
+    "v": "f",
+    "say": "जेल निकालना, छानना, पीना। इतनी मेहनत रोज़ कौन करे?",
+    "txt": "*Gel nikaalna, chhanna, peena. Itni *mehnat roz kaun kare?",
+    "shots": [
+     {
+      "clip": [
+       "IN_kitchen_woman",
+       "IN_kitchen_woman2",
+       "IN_kitchen_stove"
+      ]
+     },
+     {
+      "clip": [
+       "IN_herb_grind",
+       "IN_chai_stove",
+       "IN_chai_cup_clay"
+      ]
+     }
+    ]
+   },
+   {
+    "v": "f",
+    "say": "इसीलिए वो पौधा बस दिखावे का रह गया।",
+    "txt": "Isliye wo paudha *bas dikhave ka reh gaya.",
+    "shots": [
+     {
+      "clip": [
+       "IN_office_woman",
+       "IN_office_man_think",
+       "IN_teen_laptop"
+      ]
+     },
+     {
+      "clip": [
+       "IN_elder_phone",
+       "IN_teen_laptop"
+      ]
+     }
+    ]
+   },
+   {
+    "v": "f",
+    "say": "टीमएक्स रेड एलोवेरा ड्रिंक: एलोवेरा जूस, ग्वावा जूस और विटामिन सी।",
+    "txt": "Teamex *Red Aloe Vera Drink: *aloe vera juice, *guava juice aur *vitamin C.",
+    "shots": [
+     {
+      "photo": "products_ds/red_aloe_vera/01.jpg"
+     },
+     {
+      "photo": "products_ds/red_aloe_vera/03.jpg"
+     }
+    ],
+    "cap_y": 1390
+   },
+   {
+    "v": "f",
+    "say": "बड़े तीस मिलीलीटर, दिन में दो बार, एक गिलास पानी के साथ, खाने से पहले। बच्चे पंद्रह मिलीलीटर।",
+    "txt": "*Bade *30 ml, *din mein 2 baar, *ek glass paani ke saath, *khane se pehle. *Bachche 15 ml.",
+    "shots": [
+     {
+      "photo": "products_ds/red_aloe_vera/04.jpg"
+     },
+     {
+      "clip": [
+       "woman-drinks-water-from-her-glass",
+       "woman-drinks-from-water-bottle",
+       "silhouette-of-man-drinking-water"
+      ]
+     }
+    ],
+    "cap_y": 1390
+   },
+   {
+    "v": "f",
+    "say": "आपके घर का एलोवेरा पौधा अब कहाँ है? कमेंट कीजिए, एलो लिखिए!",
+    "txt": "Aapke ghar ka *aloe paudha ab *kahan hai? Comment karo, *ALOE likho!",
+    "shots": [
+     {
+      "clip": [
+       "IN_woman_present"
+      ]
+     },
+     {
+      "clip": [
+       "IN_woman_talk"
+      ]
+     }
+    ],
+    "big": [
+     "COMMENT KARO",
+     "*ALOE"
+    ],
+    "big_y": 1000,
+    "big_size": 100,
+    "cap_y": 1390,
+    "dm": "DM NOW  •  ALOE",
+    "small": "Yeh ek wellness product hai. Results alag-alag ho sakte hain."
+   }
+  ],
+  "style": "viral",
+  "rate": "+8%",
+  "music": [
+   148,
+   614,
+   871
+  ],
+  "end_card": "dig_aloe",
+  "end_say": "फील गुड। लुक गुड। लिव बेटर!",
+  "end_cap": "Feel Good, Look Good, Live Better!",
+  "end_pad": 1.0
+ },
+ {
+  "name": "u12b_aloe_skeptic",
+  "scenes": [
+   {
+    "v": "m",
+    "say": "लाल एलोवेरा? एलोवेरा तो हरा होता है, ये क्या नया नाटक!",
+    "txt": "*Laal aloe vera? Aloe vera to *hara hota hai, ye kya *naya natak!",
+    "shots": [
+     {
+      "clip": [
+       "IN_man_stare"
+      ]
+     },
+     {
+      "clip": [
+       "IN_man_no"
+      ]
+     }
+    ],
+    "big": [
+     "LAAL ALOE VERA?",
+     "*HARA HOTA HAI!"
+    ],
+    "big_y": 1000,
+    "big_size": 100,
+    "cap_y": 1400
+   },
+   {
+    "v": "f",
+    "say": "ये टीमएक्स का रेड एलोवेरा वेलनेस ड्रिंक है। लेबल पर एलोवेरा जूस, ग्वावा जूस और विटामिन सी लिखा है।",
+    "txt": "Ye Teamex ka *Red Aloe Vera Wellness Drink hai. *Label par *aloe juice, *guava juice, *vitamin C likha hai.",
+    "shots": [
+     {
+      "clip": [
+       "IN_woman_present"
+      ]
+     },
+     {
+      "clip": [
+       "IN_woman_talk"
+      ]
+     }
+    ]
+   },
+   {
+    "v": "m",
+    "say": "और पीना कैसे है?",
+    "txt": "Aur *peena kaise hai?",
+    "shots": [
+     {
+      "clip": [
+       "IN_man_think"
+      ]
+     }
+    ]
+   },
+   {
+    "v": "f",
+    "say": "बड़े तीस मिलीलीटर, दिन में दो बार, एक गिलास पानी के साथ, खाने से पहले।",
+    "txt": "*Bade *30 ml, *din mein 2 baar, *ek glass paani ke saath, *khane se pehle.",
+    "shots": [
+     {
+      "photo": "products_ds/red_aloe_vera/04.jpg"
+     },
+     {
+      "clip": [
+       "woman-drinks-water-from-her-glass",
+       "woman-drinks-from-water-bottle",
+       "silhouette-of-man-drinking-water"
+      ]
+     }
+    ],
+    "cap_y": 1390
+   },
+   {
+    "v": "f",
+    "say": "बच्चों के लिए पंद्रह मिलीलीटर। ये वेलनेस ड्रिंक है, दवा नहीं।",
+    "txt": "*Bachchon ke liye *15 ml. Ye *wellness drink hai, *dawai nahi.",
+    "shots": [
+     {
+      "photo": "products_ds/red_aloe_vera/03.jpg"
+     },
+     {
+      "photo": "products_ds/red_aloe_vera/01.jpg"
+     }
+    ],
+    "cap_y": 1390
+   },
+   {
+    "v": "m",
+    "say": "ठीक है, समझ आया। आप क्या सोचते हैं? कमेंट कीजिए, एलो लिखिए!",
+    "txt": "Theek hai, samajh aaya. Aap *kya sochte ho? Comment karo, *ALOE likho!",
+    "shots": [
+     {
+      "clip": [
+       "IN_man_excited"
+      ]
+     },
+     {
+      "clip": [
+       "IN_man_namaste"
+      ]
+     }
+    ],
+    "big": [
+     "COMMENT KARO",
+     "*ALOE"
+    ],
+    "big_y": 1000,
+    "big_size": 100,
+    "cap_y": 1390,
+    "dm": "DM NOW  •  ALOE",
+    "small": "Yeh ek wellness product hai. Results alag-alag ho sakte hain."
+   }
+  ],
+  "style": "viral",
+  "rate": "+8%",
+  "music": [
+   148,
+   614,
+   871
+  ],
+  "end_card": "dig_aloe",
+  "end_say": "फील गुड। लुक गुड। लिव बेटर!",
+  "end_cap": "Feel Good, Look Good, Live Better!",
+  "end_pad": 1.0
  }
 ]

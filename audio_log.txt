@@ -1,2 +1,66 @@
 FAIL audio/ef60ecc4.mp3 HTTP Error 400: Bad Request
 FAIL audio/13a1ac4e.mp3 HTTP Error 400: Bad Request
+ok audio/f465fe7e.mp3 72306
+ok audio/820ba6f9.mp3 25077
+ok audio/77fd8a63.mp3 85263
+ok audio/f2ffb807.mp3 73560
+ok audio/0f11d285.mp3 25077
+ok audio/6d17c542.mp3 77322
+cut u12a_aloe_confess:f audio/3143012d.mp3 5.08 s 57376
+cut u12a_aloe_confess:f audio/23df88a0.mp3 5.28 s 60091
+cut u12a_aloe_confess:f audio/7a623ea5.mp3 3.5 s 39362
+cut u12a_aloe_confess:f audio/28fc8dcb.mp3 5.6 s 68024
+cut u12a_aloe_confess:f audio/1c725496.mp3 7.22 s 85642
+cut u12a_aloe_confess:f audio/b20c3be8.mp3 5.12 s 56833
+cut u12a_aloe_confess:f audio/80a45496.mp3 3.09 s 32843
+cut u11a_shilajit_confess:m audio/07008714.mp3 5.7 s 65592
+cut u11a_shilajit_confess:m audio/23ca456a.mp3 4.0 s 45825
+cut u11a_shilajit_confess:m audio/97602e44.mp3 4.08 s 53611
+cut u11a_shilajit_confess:m audio/410738b7.mp3 6.16 s 78245
+cut u11a_shilajit_confess:m audio/7d7f91ad.mp3 6.58 s 82282
+cut u11a_shilajit_confess:m audio/3e85c6ac.mp3 5.01 s 59370
+cut u11b_shilajit_skeptic:f audio/f8764af9.mp3 3.8 s 45203
+cut u11b_shilajit_skeptic:f audio/100df4f2.mp3 1.42 s 15608
+cut u11b_shilajit_skeptic:f audio/d4ed7739.mp3 5.92 s 66603
+cut u11b_shilajit_skeptic:f audio/89e7831d.mp3 3.17 s 33154
+cut u10b_calcium_skeptic:f audio/8f3b0ac2.mp3 7.19 s 71378
+cut u10b_calcium_skeptic:f audio/2ea80609.mp3 7.44 s 76021
+cut u10b_calcium_skeptic:f audio/d07940c5.mp3 5.73 s 55395
+cut u10b_calcium_skeptic:m audio/cd705ff8.mp3 3.83 s 54994
+cut u10b_calcium_skeptic:m audio/98bf0821.mp3 2.0 s 28237
+cut u10b_calcium_skeptic:m audio/7b75e113.mp3 7.49 s 95386
+cut u12b_aloe_skeptic:f audio/aa09d927.mp3 8.44 s 100014
+cut u12b_aloe_skeptic:f audio/97b4cb3d.mp3 5.9 s 65562
+cut u12b_aloe_skeptic:f audio/3265a8c8.mp3 5.35 s 54588
+cut u08b_d3_skeptic:f audio/1e49631d.mp3 5.5 s 71275
+cut u08b_d3_skeptic:f audio/58f850a5.mp3 4.94 s 65456
+cut u08b_d3_skeptic:f audio/4b051e2a.mp3 6.13 s 71875
+cut u10a_calcium_confess:f audio/eec15119.mp3 4.87 s 52427
+cut u10a_calcium_confess:f audio/763daeb3.mp3 5.02 s 53969
+cut u10a_calcium_confess:f audio/59834fc2.mp3 3.84 s 39127
+cut u10a_calcium_confess:f audio/6d5a5584.mp3 5.77 s 61763
+cut u10a_calcium_confess:f audio/f7979698.mp3 7.05 s 75546
+cut u10a_calcium_confess:f audio/86a08773.mp3 4.8 s 50266
+cut u10a_calcium_confess:f audio/35febd8e.mp3 3.01 s 27339
+cut u09b_b12_skeptic:m audio/b615b0e6.mp3 5.64 s 67057
+cut u09b_b12_skeptic:m audio/07231970.mp3 6.16 s 79203
+cut u09b_b12_skeptic:m audio/2cbec37f.mp3 6.69 s 83841
+cut u11b_shilajit_skeptic:m audio/47cd2db8.mp3 6.23 s 73623
+cut u11b_shilajit_skeptic:m audio/6e613cda.mp3 8.78 s 112538
+cut u11b_shilajit_skeptic:m audio/569d773a.mp3 5.59 s 68964
+cut u08a_d3_confess:f audio/9b05819e.mp3 6.28 s 76547
+cut u08a_d3_confess:f audio/ca57f57e.mp3 5.44 s 68305
+cut u08a_d3_confess:f audio/cb7edea4.mp3 3.66 s 44935
+cut u08a_d3_confess:f audio/400a0a2c.mp3 4.96 s 65356
+cut u08a_d3_confess:f audio/8d7ca1d0.mp3 5.78 s 75864
+cut u08a_d3_confess:f audio/7e2632da.mp3 4.4 s 56095
+cut u08a_d3_confess:f audio/337834b9.mp3 3.17 s 35983
+cut u09b_b12_skeptic:f audio/2ca80619.mp3 4.23 s 51379
+cut u09b_b12_skeptic:f audio/8a086a4e.mp3 1.79 s 23181
+cut u09b_b12_skeptic:f audio/4e65af65.mp3 5.84 s 70314
+cut u09b_b12_skeptic:f audio/c7cc13e9.mp3 3.01 s 33692
+cut u09a_b12_confess:m audio/f2a60e46.mp3 6.12 s 79600
+cut u09a_b12_confess:m audio/404e577f.mp3 5.1 s 65051
+cut u09a_b12_confess:m audio/7d8f2a0c.mp3 4.0 s 52070
+cut u09a_b12_confess:m audio/52b058e2.mp3 4.64 s 55710
+cut u09a_b12_confess:m audio/07863cf5.mp3 5.97 s 68673

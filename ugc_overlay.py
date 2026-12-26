@@ -10,8 +10,8 @@ DEVA = next((p for p in ["/usr/share/fonts/truetype/noto/NotoSansDevanagari-Bold
                          "/usr/share/fonts/truetype/noto/NotoSansDevanagari-Regular.ttf"] if os.path.exists(p)), LATIN)
 OUT = "videos/ugc_beauti_skeptic_v2.mp4"
 HOOK1, HOOK2 = "हर्बल = सिर्फ़ बातें?", "सुबह | शाम 5 बजे | रात"
-CAP1 = "मुझे लगता था ये हर्बल चीज़ें बस बातें हैं।"
-CAP2 = "ये तीन बॉटल का 90 दिन का रूटीन है, कमेंट में CHART लिखो।"
+CAP1 = "मुझे लगता था ये हर्बल\nचीज़ें बस बातें हैं।"
+CAP2 = "ये तीन बॉटल का 90 दिन का रूटीन है,\nकमेंट में CHART लिखो।"
 DISC = "Wellness product, dawai nahi. Results alag-alag ho sakte hain. Doctor ki salah lein."
 END_SECS = 2.6
 
@@ -72,7 +72,7 @@ def layer(hook, cap):
     d.rounded_rectangle((50, top, W - 50, top + lh * len(hl) + 30), radius=36, fill=(0, 0, 0, 150))
     y = top + 18
     for ln in hl: draw_mixed(d, W / 2, y, ln, 88, "white"); y += lh
-    cl = wrap(d, cap, 64, W - 140); y = 1400 - 45 * (len(cl) - 1)
+    cl = cap.split("\n"); y = 1560 - 45 * (len(cl) - 1)
     for ln in cl: draw_mixed(d, W / 2, y, ln, 64, "white"); y += 92
     fw = ImageFont.truetype(LATIN, 40); w = d.textlength(WATERMARK, font=fw)
     d.text(((W - w) / 2, H / 2 - 20), WATERMARK, font=fw, fill=(255, 255, 255, 95))

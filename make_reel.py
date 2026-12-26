@@ -271,5 +271,7 @@ def make(reel):
     print("done", name, round(total, 1), "s")
 
 if __name__ == "__main__":
+    if sys.argv[1:] == ["ugc_overlay"]:
+        import ugc_overlay; ugc_overlay.main(); raise SystemExit(0)
     reels = {r["name"]: r for r in json.load(open("reels.json"))}
     for n in sys.argv[1:]: make(reels[n])

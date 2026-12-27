@@ -15413,25 +15413,6 @@
     ]
    },
    {
-    "v": "f",
-    "say": "चौबीस घंटे में चार स्प्रे से ज़्यादा नहीं। ये सप्लीमेंट है, धूप की जगह नहीं।",
-    "txt": "*24 ghante mein *4 spray se zyada nahi. Ye *supplement hai, *dhoop ki jagah nahi.",
-    "shots": [
-     {
-      "photo": "products_ds/d3_spray/03.jpg"
-     },
-     {
-      "clip": [
-       "IN_couple_walk_street",
-       "IN_couple_walk_hands",
-       "IN_woman_walk_lake",
-       "IN_elders_bench_sunset"
-      ]
-     }
-    ],
-    "cap_y": 1390
-   },
-   {
     "v": "m",
     "say": "ठीक है, मैं भी देखता हूँ। आप क्या लेते हैं? कमेंट कीजिए, डी थ्री लिखिए!",
     "txt": "Theek hai, main bhi dekhta hoon. Aap *kya lete ho? Comment karo, *D3 likho!",
@@ -15593,20 +15574,6 @@
       ]
      }
     ]
-   },
-   {
-    "v": "m",
-    "say": "बोतल हिलाइए, मुँह में स्प्रे कीजिए। स्ट्रॉबेरी फ़्लेवर है, चौबीस घंटे में चार स्प्रे तक।",
-    "txt": "Bottle *hilaiye, *muh mein spray. *Strawberry flavour, *24 ghante mein *4 spray tak.",
-    "shots": [
-     {
-      "photo": "products_ds/b12_spray/03.jpg"
-     },
-     {
-      "photo": "products_ds/b12_spray/06.jpg"
-     }
-    ],
-    "cap_y": 1390
    },
    {
     "v": "f",
@@ -15774,20 +15741,6 @@
     ]
    },
    {
-    "v": "f",
-    "say": "रोज़ की ज़रूरत में सपोर्ट। इसमें कैल्शियम सिट्रेट, विटामिन डी थ्री, मैग्नीशियम और ज़िंक है।",
-    "txt": "Roz ki *zaroorat mein *support. Isme *calcium citrate, *vitamin D3, *magnesium, *zinc.",
-    "shots": [
-     {
-      "photo": "products_ds/calcium_chewable/05.jpg"
-     },
-     {
-      "photo": "products_ds/calcium_chewable/06.jpg"
-     }
-    ],
-    "cap_y": 1390
-   },
-   {
     "v": "m",
     "say": "ठीक है, खाना भी, धूप भी, और ज़रूरत हो तो सप्लीमेंट। कमेंट कीजिए, कैल्शियम लिखिए!",
     "txt": "Theek hai, *khana bhi, *dhoop bhi, aur zaroorat ho to *supplement. Comment karo, *CALCIUM likho!",
@@ -15949,20 +15902,6 @@
       ]
      }
     ]
-   },
-   {
-    "v": "m",
-    "say": "शिलाजीत, काली मूसली, अश्वगंधा और इमली। दूध, नट्स, मूँगफली, सोया अलग से नहीं डाले गए।",
-    "txt": "*Shilajit, *kali musli, *ashwagandha, *imli. *Doodh, nuts, moongfali, soya *alag se nahi.",
-    "shots": [
-     {
-      "photo": "products_ds/shilajit_gummy/05.jpg"
-     },
-     {
-      "photo": "products_ds/shilajit_gummy/01.jpg"
-     }
-    ],
-    "cap_y": 1390
    },
    {
     "v": "f",
@@ -16130,24 +16069,6 @@
     ]
    },
    {
-    "v": "f",
-    "say": "बड़े तीस मिलीलीटर, दिन में दो बार, एक गिलास पानी के साथ, खाने से पहले।",
-    "txt": "*Bade *30 ml, *din mein 2 baar, *ek glass paani ke saath, *khane se pehle.",
-    "shots": [
-     {
-      "photo": "products_ds/red_aloe_vera/04.jpg"
-     },
-     {
-      "clip": [
-       "woman-drinks-water-from-her-glass",
-       "woman-drinks-from-water-bottle",
-       "silhouette-of-man-drinking-water"
-      ]
-     }
-    ],
-    "cap_y": 1390
-   },
-   {
     "v": "m",
     "say": "ठीक है, समझ आया। आप क्या सोचते हैं? कमेंट कीजिए, एलो लिखिए!",
     "txt": "Theek hai, samajh aaya. Aap *kya sochte ho? Comment karo, *ALOE likho!",
@@ -16224,8 +16145,8 @@
    },
    {
     "v": "f",
-    "say": "सेव कर लो, दोस्त को भेजो। फ़्री सात दिन का चार्ट चाहिए? कमेंट में चार्ट लिखो।",
-    "txt": "*Save kar lo, dost ko *bhejo. Free *7 din ka chart chahiye? Comment mein *CHART likho.",
+    "say": "सेव कर लो, दोस्त को भेजो। फ़्री चार्ट के लिए कमेंट में चार्ट लिखो।",
+    "txt": "*Save kar lo, dost ko *bhejo. Free chart ke liye comment mein *CHART likho.",
     "shots": [
      {
       "card": "list_l01_meal_3"
@@ -16246,7 +16167,8 @@
   "end_card": "end_beautilook",
   "end_say": "फील गुड, लुक गुड, लिव बेटर!",
   "end_cap": "Feel Good, Look Good, Live Better!",
-  "end_pad": 1.0
+  "end_pad": 1.0,
+  "voice_rate": "+12%"
  },
  {
   "name": "l02_morning",
@@ -16286,8 +16208,8 @@
    },
    {
     "v": "m",
-    "say": "सेव कर लो, दोस्त को भेजो। फ़्री सात दिन का चार्ट चाहिए? कमेंट में चार्ट लिखो।",
-    "txt": "*Save kar lo, dost ko *bhejo. Free *7 din ka chart chahiye? Comment mein *CHART likho.",
+    "say": "सेव कर लो, दोस्त को भेजो। फ़्री चार्ट के लिए कमेंट में चार्ट लिखो।",
+    "txt": "*Save kar lo, dost ko *bhejo. Free chart ke liye comment mein *CHART likho.",
     "shots": [
      {
       "card": "list_l02_morning_3"
@@ -16308,7 +16230,8 @@
   "end_card": "end_beautilook",
   "end_say": "फील गुड, लुक गुड, लिव बेटर!",
   "end_cap": "Feel Good, Look Good, Live Better!",
-  "end_pad": 1.0
+  "end_pad": 1.0,
+  "voice_rate": "+12%"
  },
  {
   "name": "l03_night",
@@ -16348,8 +16271,8 @@
    },
    {
     "v": "f",
-    "say": "सेव कर लो, दोस्त को भेजो। फ़्री सात दिन का चार्ट चाहिए? कमेंट में चार्ट लिखो।",
-    "txt": "*Save kar lo, dost ko *bhejo. Free *7 din ka chart chahiye? Comment mein *CHART likho.",
+    "say": "सेव कर लो, दोस्त को भेजो। फ़्री चार्ट के लिए कमेंट में चार्ट लिखो।",
+    "txt": "*Save kar lo, dost ko *bhejo. Free chart ke liye comment mein *CHART likho.",
     "shots": [
      {
       "card": "list_l03_night_3"
@@ -16370,7 +16293,8 @@
   "end_card": "end_beautilook",
   "end_say": "फील गुड, लुक गुड, लिव बेटर!",
   "end_cap": "Feel Good, Look Good, Live Better!",
-  "end_pad": 1.0
+  "end_pad": 1.0,
+  "voice_rate": "+12%"
  },
  {
   "name": "l04_chai",
@@ -16410,8 +16334,8 @@
    },
    {
     "v": "m",
-    "say": "सेव कर लो, दोस्त को भेजो। फ़्री सात दिन का चार्ट चाहिए? कमेंट में चार्ट लिखो।",
-    "txt": "*Save kar lo, dost ko *bhejo. Free *7 din ka chart chahiye? Comment mein *CHART likho.",
+    "say": "सेव कर लो, दोस्त को भेजो। फ़्री चार्ट के लिए कमेंट में चार्ट लिखो।",
+    "txt": "*Save kar lo, dost ko *bhejo. Free chart ke liye comment mein *CHART likho.",
     "shots": [
      {
       "card": "list_l04_chai_3"
@@ -16432,7 +16356,8 @@
   "end_card": "end_beautilook",
   "end_say": "फील गुड, लुक गुड, लिव बेटर!",
   "end_cap": "Feel Good, Look Good, Live Better!",
-  "end_pad": 1.0
+  "end_pad": 1.0,
+  "voice_rate": "+12%"
  },
  {
   "name": "l05_desk",
@@ -16472,8 +16397,8 @@
    },
    {
     "v": "f",
-    "say": "सेव कर लो, दोस्त को भेजो। फ़्री सात दिन का चार्ट चाहिए? कमेंट में चार्ट लिखो।",
-    "txt": "*Save kar lo, dost ko *bhejo. Free *7 din ka chart chahiye? Comment mein *CHART likho.",
+    "say": "सेव कर लो, दोस्त को भेजो। फ़्री चार्ट के लिए कमेंट में चार्ट लिखो।",
+    "txt": "*Save kar lo, dost ko *bhejo. Free chart ke liye comment mein *CHART likho.",
     "shots": [
      {
       "card": "list_l05_desk_3"
@@ -16494,7 +16419,8 @@
   "end_card": "end_beautilook",
   "end_say": "फील गुड, लुक गुड, लिव बेटर!",
   "end_cap": "Feel Good, Look Good, Live Better!",
-  "end_pad": 1.0
+  "end_pad": 1.0,
+  "voice_rate": "+12%"
  },
  {
   "name": "l06_dadi",
@@ -16534,8 +16460,8 @@
    },
    {
     "v": "m",
-    "say": "सेव कर लो, दोस्त को भेजो। फ़्री सात दिन का चार्ट चाहिए? कमेंट में चार्ट लिखो।",
-    "txt": "*Save kar lo, dost ko *bhejo. Free *7 din ka chart chahiye? Comment mein *CHART likho.",
+    "say": "सेव कर लो, दोस्त को भेजो। फ़्री चार्ट के लिए कमेंट में चार्ट लिखो।",
+    "txt": "*Save kar lo, dost ko *bhejo. Free chart ke liye comment mein *CHART likho.",
     "shots": [
      {
       "card": "list_l06_dadi_3"
@@ -16556,6 +16482,7 @@
   "end_card": "end_beautilook",
   "end_say": "फील गुड, लुक गुड, लिव बेटर!",
   "end_cap": "Feel Good, Look Good, Live Better!",
-  "end_pad": 1.0
+  "end_pad": 1.0,
+  "voice_rate": "+12%"
  }
 ]

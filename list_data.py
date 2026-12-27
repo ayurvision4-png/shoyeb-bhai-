@@ -1,7 +1,7 @@
 # -*- coding: utf-8 -*-
 # Save-worthy "desi checklist" reels (Dec 27 viral fix). General wellness habits only: no product claims, no disease / cure / weight-loss promises.
-CTA_SAY = "सेव कर लो, दोस्त को भेजो। फ़्री सात दिन का चार्ट चाहिए? कमेंट में चार्ट लिखो।"
-CTA_TXT = "*Save kar lo, dost ko *bhejo. Free *7 din ka chart chahiye? Comment mein *CHART likho."
+CTA_SAY = "सेव कर लो, दोस्त को भेजो। फ़्री चार्ट के लिए कमेंट में चार्ट लिखो।"
+CTA_TXT = "*Save kar lo, dost ko *bhejo. Free chart ke liye comment mein *CHART likho."
 DISC = "Yeh general wellness tips hain, medical advice nahi."
 # key, voice, title line1, title line2, items(5, Hinglish), say0, txt0, say1, txt1, say2, txt2
 LISTS = [

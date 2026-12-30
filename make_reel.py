@@ -274,4 +274,6 @@ if __name__ == "__main__":
     if sys.argv[1:] == ["ugc_overlay"]:
         import ugc_overlay; ugc_overlay.main(); raise SystemExit(0)
     reels = {r["name"]: r for r in json.load(open("reels.json"))}
-    for n in sys.argv[1:]: make(reels[n])
+    for n in sys.argv[1:]:
+        if n == "ugc_cine": import ugc_cine; ugc_cine.main()
+        else: make(reels[n])

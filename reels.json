@@ -16484,5 +16484,85 @@
   "end_cap": "Feel Good, Look Good, Live Better!",
   "end_pad": 1.0,
   "voice_rate": "+12%"
+ },
+ {
+  "name": "cine_a_tail",
+  "scenes": [
+   {
+    "v": "f",
+    "say": "एक दोस्त ने कहा, पहले पूरा रूटीन देख, फिर बोलना।",
+    "txt": "Ek dost ne bola, *pehle poora *routine dekh, phir bolna.",
+    "shots": [
+     {
+      "photo": "products_ds/beautilook/02.jpg"
+     }
+    ],
+    "cap_y": 1390
+   },
+   {
+    "v": "f",
+    "say": "ये ब्यूटीलुक है। सुबह दो टैबलेट, शाम पाँच बजे दो, और रात को एक।",
+    "txt": "Ye *Beautilook hai. *Subah 2 tablet, *shaam 5 baje 2, *raat ko 1.",
+    "shots": [
+     {
+      "photo": "products_ds/beautilook/01.jpg"
+     }
+    ],
+    "cap_y": 1390
+   },
+   {
+    "v": "f",
+    "say": "इसमें त्रिफला, एलोवेरा, अनानास, गुलाब और नींबू जैसी जड़ी-बूटियाँ हैं।",
+    "txt": "Isme *triphala, *aloe vera, *anannas, *gulab aur *nimbu jaisi herbs hain.",
+    "shots": [
+     {
+      "photo": "products_ds/beautilook/03.jpg"
+     }
+    ],
+    "cap_y": 1390
+   },
+   {
+    "v": "f",
+    "say": "नब्बे दिन का रूटीन है। नतीजे सबके अलग होते हैं।",
+    "txt": "*90 din ka routine hai. *Nateeje sabke alag hote hain.",
+    "shots": [
+     {
+      "photo": "products_ds/beautilook/04.jpg"
+     }
+    ],
+    "cap_y": 1390
+   },
+   {
+    "v": "f",
+    "say": "पूरा चार्ट चाहिए? कमेंट में चार्ट लिखो, या अभी डीएम करो।",
+    "txt": "Poora chart chahiye? Comment mein *CHART likho, ya abhi *DM karo.",
+    "shots": [
+     {
+      "photo": "products_ds/beautilook/01.jpg"
+     }
+    ],
+    "big": [
+     "COMMENT KARO",
+     "*CHART"
+    ],
+    "big_y": 1000,
+    "big_size": 100,
+    "cap_y": 1390,
+    "dm": "DM NOW  •  CHART",
+    "small": "Yeh ek wellness product hai. Results alag-alag ho sakte hain."
+   }
+  ],
+  "style": "viral",
+  "rate": "+8%",
+  "music": [
+   148,
+   614,
+   871
+  ],
+  "end_card": "end_beautilook",
+  "end_say": "फील गुड, लुक गुड, लिव बेटर!",
+  "end_cap": "Feel Good, Look Good, Live Better!",
+  "end_pad": 1.0,
+  "voice_rate": "+6%"
  }
 ]

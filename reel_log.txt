@@ -1,3 +1,5 @@
 viral font: /usr/share/fonts/opentype/montserrat/Montserrat-ExtraBold.otf
 using ElevenLabs audio/337834b9.mp3
 done cine_a_tail 29.5 s
+using ElevenLabs audio/337834b9.mp3
+done cine_b_tail 28.2 s

@@ -29,3 +29,7 @@ _ts = [up("f", s, t, sh) for s, t, sh in _T]
 _ts.append(uc("f", "पूरा चार्ट चाहिए? कमेंट में चार्ट लिखो, या अभी डीएम करो।", "Poora chart chahiye? Comment mein *CHART likho, ya abhi *DM karo.", [ph(BL, 1)], "CHART"))
 _c = reel("cine_a_tail", "f", _ts); _c["voice_rate"] = "+6%"; R.append(_c)
 print("v6 cine tail added")
+# B (male skeptic) tail: same product scenes, male voice
+_tb = [up("m", s, t, sh) for s, t, sh in _T]
+_tb.append(uc("m", "पूरा चार्ट चाहिए? कमेंट में चार्ट लिखो, या अभी डीएम करो।", "Poora chart chahiye? Comment mein *CHART likho, ya abhi *DM karo.", [ph(BL, 1)], "CHART"))
+_c = reel("cine_b_tail", "m", _tb); _c["voice_rate"] = "+6%"; R.append(_c)

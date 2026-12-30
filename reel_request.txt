@@ -1,1 +1,1 @@
-cine_a_tail
+cine_a_tail cine_b_tail
